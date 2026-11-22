@@ -46,11 +46,12 @@ $$('nav button').forEach(b=>b.onclick=()=>show(b.dataset.tab));
 function enter(){
   $('#login').hidden=true;if($('.shell'))$('.shell').hidden=false;$('#top').hidden=false;$('#app').hidden=false;
   $('#who').textContent=S.user+($('#av')?'':(ROLE==='admin'?' (manager)':''));if($('#av'))$('#av').textContent=S.user.slice(0,1).toUpperCase();
+  if(S.groups.includes('admin')){$('#role').textContent='Manager';if($('#to-admin'))$('#to-admin').hidden=false}
   show('find');
 }
 function signOut(msg){
   Object.assign(S,{token:null,user:'',groups:[]});
-  if($('.shell'))$('.shell').hidden=true;$('#top').hidden=true;$('#app').hidden=true;$('#login').hidden=false;
+  if($('.shell'))$('.shell').hidden=true;if(ROLE==='staff'){$('#role').textContent='Staff';$('#to-admin').hidden=true}$('#top').hidden=true;$('#app').hidden=true;$('#login').hidden=false;
   $('#r-find').innerHTML=$('#r-list').innerHTML='';note($('#m-find'));note($('#m-store'));
   $('#f-newpw').hidden=true;$('#f-login').hidden=false;note($('#m-login'),msg||'');$('#u').focus();
 }
@@ -83,7 +84,7 @@ $('#relock').onclick=()=>location.reload();
 $$('input[name=mode]').forEach(r=>r.onchange=()=>{
   const id=r.value==='id';
   if(!r.checked)return;
-  $('#method').hidden=!id;if($('#name-hint'))$('#name-hint').hidden=id;
+  if($('#name-hint'))$('#name-hint').hidden=id;
   $('#q-label').textContent=id?'Item ID':'Item name';$('#q').placeholder=id?'9030':'Life jacket';$('#q').focus();
 });
 $('#f-find').onsubmit=async e=>{
@@ -92,15 +93,12 @@ $('#f-find').onsubmit=async e=>{
   $('#r-find').innerHTML='';
   if(!q)return note($('#m-find'),id?'Enter an item ID.':'Enter an item name.','bad');
   b.disabled=true;note($('#m-find'),'Searching…');
-  const bin=id&&$('input[name=method]:checked').value==='binary';
-  const j=await api('GET',id?'/api/items/'+encodeURIComponent(q)+(bin?'?method=binary':''):'/api/search?name='+encodeURIComponent(q));
+  const j=await api('GET',id?'/api/items/'+encodeURIComponent(q):'/api/search?name='+encodeURIComponent(q));
   b.disabled=false;
   if(!j.ok)return note($('#m-find'),j.error.message,'bad');
   const items=j.data.items||[j.data.item];
   const D=j.data,n=D.count||items.length;
-  note($('#m-find'),D.method==='binary_search'
-    ?`Found in ${j.ms} ms with binary search: ${D.steps} ${D.steps===1?'step':'steps'} over ${D.total} sorted IDs, number ${D.position} in the sorted list. Quick Sort took ${D.sort_ms} ms and the search ${D.search_ms} ms.`
-    :`Found ${n} ${n===1?'item':'items'} in ${j.ms} ms.`+(D.truncated?` Showing the first ${items.length}, type more letters to narrow it down.`:'')+(D.sort_ms!=null?` Sorted by ID in ${D.sort_ms} ms.`:''),'ok');
+  note($('#m-find'),`Found ${n} ${n===1?'item':'items'} in ${j.ms} ms.`+(D.truncated?` Showing the first ${items.length}, type more letters to narrow it down.`:'')+(D.sort_ms!=null?` Sorted by ID in ${D.sort_ms} ms.`:''),'ok');
   $('#r-find').innerHTML=table(items);
 };
 

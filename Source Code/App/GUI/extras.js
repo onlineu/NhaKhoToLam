@@ -1,6 +1,6 @@
 // Name suggestions, route planner map and manager benchmark. Loaded after app.js, which provides api, note, chips, S, $, $$, esc and show.
 
-// ---------- name suggestions (the backend walks a Trie) ----------
+// Name Suggestions
 (()=>{
   const q=$('#q'),ul=$('#sug');let seq=0,timer=null,items=[],cur=-1;
   const close=()=>{ul.hidden=true;items=[];cur=-1;q.setAttribute('aria-expanded','false');q.removeAttribute('aria-activedescendant')};
@@ -33,7 +33,7 @@
   $$('input[name=mode]').forEach(r=>r.addEventListener('change',close));
 })();
 
-// ---------- manager benchmark ----------
+// Manager Benchmark
 if($('#p-bench'))(()=>{
   const lg=(v,max)=>Math.max(2,Math.round(100*Math.log10(1+v)/Math.log10(1+max)));
   const us=v=>v>=1000?(v/1000).toFixed(2)+' ms':v+' µs';

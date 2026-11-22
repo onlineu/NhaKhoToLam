@@ -56,7 +56,7 @@
       <button data-tab="bench"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><path d="M5 20V10M12 20V4M19 20v-7"/></svg>Benchmark</button>
     </nav>
     <div class="side-foot">
-      <div class="user"><span class="av" id="av"></span><div><b id="who"></b><span class="role">Manager</span></div></div>
+      <div class="user"><span class="av" id="av"></span><div><b id="who"></b><span class="role" id="role">Manager</span></div></div>
       <div class="devline">Device <b class="dev"></b><button type="button" class="copy" data-copy>Copy</button></div>
       <button class="ghost" id="out" type="button">Sign out</button>
     </div>
@@ -71,13 +71,6 @@
           <label><input type="radio" name="mode" value="id" checked><span>Item ID</span></label>
           <label><input type="radio" name="mode" value="name"><span>Item name</span></label>
         </fieldset>
-        <div id="method">
-          <fieldset class="seg"><legend>Lookup method</legend>
-            <label><input type="radio" name="method" value="direct" checked><span>Direct lookup</span></label>
-            <label><input type="radio" name="method" value="binary"><span>Binary search</span></label>
-          </fieldset>
-          <p class="hint">Binary search sorts every ID with Quick Sort, then halves the sorted list until it finds the ID.</p>
-        </div>
         <label for="q" id="q-label">Item ID</label>
         <div class="combo"><input id="q" type="text" autocomplete="off" placeholder="9030" role="combobox" aria-autocomplete="list" aria-controls="sug" aria-expanded="false"><ul id="sug" class="sug" role="listbox" hidden></ul></div>
         <p class="hint" id="name-hint" hidden>Type the start of any word in the name, in any case. For example j, life or life jac finds Life Jacket.</p>

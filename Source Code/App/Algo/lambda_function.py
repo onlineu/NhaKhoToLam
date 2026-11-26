@@ -64,14 +64,18 @@ def store_item(user, payload):
             return _err(409, "DUPLICATE_ID", "That ID already exists.")
         return _ok({"item": item, "id_source": "manual"}, 201)
 
-    # Automatic ID: a manually chosen ID may already occupy the counter's next value
+    # Automatic ID. If the counter is behind IDs that already exist (items loaded in bulk, or
+    # typed by hand), the first collision moves the counter past the highest ID, once.
+    resynced = False
     for _ in range(AUTO_ID_RETRIES):
         try:
             item = db.put_item(db.next_counter_id(), name, description, location, user["username"], quantity)
             suggest.invalidate()
             return _ok({"item": item, "id_source": "auto"}, 201)
         except db.DuplicateIdError:
-            continue
+            if not resynced:
+                db.raise_counter_to(max(db.scan_item_ids(), default=0))
+                resynced = True
     return _err(503, "ID_ASSIGNMENT_FAILED", "Could not assign an ID. Please try again.")
 
 
@@ -108,6 +112,12 @@ def run_benchmark(user, payload):
     result = benchmarking.run(ids, db.get_item)
     result["read_ms"] = read_ms
     return _ok(result)
+
+
+def run_route_benchmark(user, payload):
+    if "admin" not in user["groups"]:
+        return _err(403, "FORBIDDEN", "Only managers can run the benchmark.")
+    return _ok({"sizes": benchmarking.run_routes()})
 
 
 def find_item_binary(user, payload):
@@ -172,6 +182,7 @@ ACTIONS = {
     "suggest_names": suggest_names,
     "plan_route": plan_route,
     "run_benchmark": run_benchmark,
+    "run_route_benchmark": run_route_benchmark,
     "search_name": search_name,
     "list_items": list_items,
     "delete_item": delete_item,

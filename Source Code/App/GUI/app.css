@@ -102,3 +102,11 @@ select:focus-visible{outline:3px solid var(--ring);outline-offset:2px}
 h3{font-size:1.05rem;margin:1.75rem 0 0}.num{text-align:right;font-variant-numeric:tabular-nums;white-space:nowrap;font-weight:700}
 .meter{display:block;height:10px;background:var(--chip);border-radius:5px;min-width:110px}.meter i{display:block;height:100%;background:var(--amber);border-radius:5px}
 .cx{color:var(--mute);font-size:.9rem}
+.side-foot a{color:var(--amber);font-weight:700;text-decoration:none}.side-foot a:hover{text-decoration:underline}
+
+.navlabel{margin:.9rem .8rem .15rem;font-size:.82rem;font-weight:700;color:rgba(255,255,255,.55)}
+nav .navlabel:first-child{margin-top:0}
+.sub2{display:block;font-weight:500;color:var(--mute);font-size:.82rem}
+.order{list-style:none;margin:1rem 0 0;padding:0;display:flex;flex-direction:column;gap:.75rem}
+.order li{display:flex;gap:.85rem;align-items:flex-start}.order .pin{flex:none}
+#map{margin-top:1.25rem}

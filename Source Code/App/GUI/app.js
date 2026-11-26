@@ -138,7 +138,7 @@ document.addEventListener('click',async e=>{
   else{$('#r-find').innerHTML='';note($('#m-find'),`Deleted item ${j.data.deleted}.`,'ok')}
 });
 
-// ---------- demo mode (?demo): in-memory stand-in for the real API, for screenshots and design review ----------
+// Demo Mode
 const DB=[67,9030,9293,150,4410].map((n,i)=>({item_id:n,name:['Plush toy','Pallet jack','Safety vest','Plush toy','Life Jacket'][i],description:['Soft toy, boxed','Manual, 2 tonne','High visibility, size L','Seasonal stock','Adult, orange'][i],location:['Aisle 2, shelf B','Aisle 7, bay 3','Aisle 1, shelf A','Aisle 2, shelf C','Aisle 5, shelf D'][i],quantity:[40,6,120,3,15][i],created_by:'jake',created_at:'2026-11-0'+(i+2)+'T09:00:00+00:00'}));
 let nextId=1;
 const validId=x=>/^[0-9]+$/.test(x)||/^[0-9]{1,3}(,[0-9]{3})+$/.test(x);
@@ -152,6 +152,9 @@ function mock(path,o){
   if(p==='/api/benchmark'){const s=(name,ms,complexity)=>({name,ms,complexity,note:''}),q=(name,prep,us,complexity)=>({name,prep_ms:prep,per_lookup_us:us,total_ms:+(prep+us/1000).toFixed(3),complexity,note:''});
     return R(200,{demo:true,n:DB.length,read_ms:40,targets:DB.length,sorts:[s('Quick Sort (ours)',19.2,'O(n log n) average, O(n²) worst'),s('Merge Sort',24.1,'O(n log n) always'),s('Heap Sort',46.5,'O(n log n) always'),s('Insertion Sort',1918,'O(n²)'),s('Python sorted (Timsort)',0.8,'O(n log n), built in')],
       searches:[q('Binary search (ours)',19.2,1.4,'O(log n) after sorting'),q('Interpolation search',19.2,2.1,'O(log log n) if IDs are evenly spread'),q('Linear search',0,160,'O(n)'),q('Hash set (Python set)',0.4,0.06,'O(1) average after building'),q('DynamoDB direct lookup',0,9000,'O(1) key lookup, one network call')]})}
+  if(p==='/api/route-benchmark'){const T={4:[.1,24,.3,.02],6:[1.4,720,.9,.03],8:[160,40320,4.1,.05],9:[1530,362880,11.5,.07],10:[null,0,24,.08],12:[null,0,120,.1]},km={4:12.4,6:17.9,8:22.3,9:24.1,10:26.8,12:31.2},gap={4:0,6:4.2,8:9.8,9:7.1,10:12.6,12:11.9};
+    return R(200,{demo:true,sizes:Object.keys(T).map(k=>{const [b,c,h,n]=T[k],d=km[k]*1000,r=(a,ms,ch,x)=>({algorithm:a,skipped:false,distance_m:x,elapsed_ms:ms,checked:ch,gap_pct:+(((x-d)/d)*100).toFixed(2)});
+      return {stops:+k,results:[b===null?{algorithm:'brute_force',skipped:true}:r('brute_force',b,c,d),r('held_karp',h,+k*+k*2**+k/2|0,d),r('nearest_neighbour',n,+k*+k,d*(1+gap[k]/100))]}})})}
   if(p==='/api/route'){const P=b.points,n=P.length,rad=x=>x*Math.PI/180,hv=(a,c)=>{const h=Math.sin(rad(c.lat-a.lat)/2)**2+Math.cos(rad(a.lat))*Math.cos(rad(c.lat))*Math.sin(rad(c.lng-a.lng)/2)**2;return 12742017.6*Math.asin(Math.sqrt(h))};
     const D=b.matrix||P.map(a=>P.map(c=>hv(a,c))),cost=r=>r.slice(1).reduce((t,x,i)=>t+D[r[i]][x],0)+(b.round_trip?D[r[r.length-1]][0]:0);
     if(b.algorithm==='brute_force'&&n>10)return R(400,'Brute force supports at most 9 client stops. Pick another algorithm or remove stops.');

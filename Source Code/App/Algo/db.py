@@ -57,6 +57,21 @@ def next_counter_id():
     return int(resp["Attributes"]["current_value"])
 
 
+def raise_counter_to(value):
+    """Move the automatic ID counter up to at least value, never down.
+    Needed when items were loaded or typed with their own IDs, so the counter is behind them."""
+    try:
+        table("COUNTERS_TABLE").update_item(
+            Key={"counter_name": "item_id"},
+            UpdateExpression="SET current_value = :v",
+            ConditionExpression="attribute_not_exists(current_value) OR current_value < :v",
+            ExpressionAttributeValues={":v": value},
+        )
+    except ClientError as err:
+        if not _is_condition_failure(err):
+            raise
+
+
 def put_item(item_id, name, description, location, created_by, quantity=1):
     item = {
         "item_id": item_id,

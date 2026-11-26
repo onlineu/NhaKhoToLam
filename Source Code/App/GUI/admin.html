@@ -49,11 +49,14 @@
   <aside id="top" hidden>
     <div class="logo"><svg viewBox="0 0 32 32" aria-hidden="true"><rect class="c2" x="10" y="3" width="12" height="12" rx="2"/><rect class="c1" x="3" y="17" width="12" height="12" rx="2"/><rect class="c2" x="17" y="17" width="12" height="12" rx="2" opacity=".85"/></svg>NhaKhoToLam</div>
     <nav aria-label="Sections">
+      <p class="navlabel">Warehouse</p>
       <button data-tab="find"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><circle cx="11" cy="11" r="7"/><path d="M20 20l-4-4"/></svg>Find</button>
       <button data-tab="store"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="4" y="4" width="16" height="16" rx="3"/><path d="M12 8v8M8 12h8"/></svg>Store</button>
       <button data-tab="list"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><path d="M8 6h12M8 12h12M8 18h12M4 6h.01M4 12h.01M4 18h.01"/></svg>All items</button>
       <button data-tab="route"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="6" cy="19" r="2"/><circle cx="18" cy="5" r="2"/><path d="M8 19h6a4 4 0 0 0 0-8h-4a4 4 0 0 1 0-8h6"/></svg>Route planner</button>
-      <button data-tab="bench"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><path d="M5 20V10M12 20V4M19 20v-7"/></svg>Benchmark</button>
+      <p class="navlabel">Testing tools</p>
+      <button data-tab="bench"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><path d="M5 20V10M12 20V4M19 20v-7"/></svg>Sort and search</button>
+      <button data-tab="rbench"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="6" cy="19" r="2"/><circle cx="18" cy="5" r="2"/><path d="M8 19h6a4 4 0 0 0 0-8h-4a4 4 0 0 1 0-8h6"/></svg>Route benchmark</button>
     </nav>
     <div class="side-foot">
       <div class="user"><span class="av" id="av"></span><div><b id="who"></b><span class="role" id="role">Manager</span></div></div>
@@ -115,31 +118,34 @@
 
     <div id="p-route" class="panel" hidden>
       <h2>Route planner</h2>
-      <p class="sub">Click the map to place the warehouse first, then each client stop. Pick how the shortest route is found.</p>
-      <div class="route-ctl">
-        <div><label for="algo">Algorithm</label>
-          <select id="algo">
-            <option value="brute_force">Brute force: exhaustive search (up to 9 stops)</option>
-            <option value="held_karp">Dynamic programming: Held-Karp (up to 12 stops)</option>
-            <option value="nearest_neighbour">Nearest neighbour: greedy (up to 12 stops)</option>
-          </select></div>
-        <label class="check"><input type="checkbox" id="trip" checked> Return to the warehouse</label>
-      </div>
-      <div id="map" aria-label="Map for placing the warehouse and client stops"></div>
+      <p class="sub">Type the warehouse and the client addresses. The shortest route is found with the Held-Karp algorithm (dynamic programming, up to 12 clients).</p>
+      <label for="addr-w">Warehouse address</label>
+      <input id="addr-w" type="text" autocomplete="off" placeholder="1 Dai Co Viet, Hai Ba Trung, Ha Noi">
+      <label for="addr-c">Client addresses, one per line</label>
+      <textarea id="addr-c" rows="5" placeholder="12 Hang Bai, Hoan Kiem, Ha Noi&#10;54 Lieu Giai, Ba Dinh, Ha Noi"></textarea>
+      <label class="check" style="margin-top:1rem"><input type="checkbox" id="trip" checked> Return to the warehouse</label>
       <div class="row">
         <button class="btn" id="run-route" type="button">Find shortest route</button>
-        <button class="ghost" id="undo-stop" type="button">Undo last stop</button>
-        <button class="ghost" id="clear-stops" type="button">Clear map</button>
+        <button class="ghost" id="clear-stops" type="button">Clear</button>
       </div>
       <div id="m-route" role="status"></div>
+      <div id="map" aria-label="Map showing the warehouse and the route"></div>
+      <div id="r-route"></div>
     </div>
 
     <div id="p-bench" class="panel" hidden>
-      <h2>Algorithm benchmark</h2>
+      <h2>Sort and search benchmark</h2>
       <p class="sub">Times each algorithm on the real item IDs stored in DynamoDB, inside the backend. Nothing is changed.</p>
       <button class="btn" id="run-bench" type="button">Run benchmark</button>
       <div id="m-bench" role="status"></div>
       <div id="r-bench"></div>
+    </div>
+    <div id="p-rbench" class="panel" hidden>
+      <h2>Route planner benchmark</h2>
+      <p class="sub">Runs brute force, Held-Karp and nearest neighbour on the same random stops around Hanoi, using straight-line distances. Testing only, nothing is stored.</p>
+      <button class="btn" id="run-rbench" type="button">Run route benchmark</button>
+      <div id="m-rbench" role="status"></div>
+      <div id="r-rbench"></div>
     </div>
   </main>
 </div>

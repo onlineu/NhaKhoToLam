@@ -115,23 +115,19 @@
 
     <div id="p-route" class="panel" hidden>
       <h2>Route planner</h2>
-      <p class="sub">Click the map to place the warehouse first, then each client stop. Pick how the shortest route is found.</p>
-      <div class="route-ctl">
-        <div><label for="algo">Algorithm</label>
-          <select id="algo">
-            <option value="brute_force">Brute force: exhaustive search (up to 9 stops)</option>
-            <option value="held_karp">Dynamic programming: Held-Karp (up to 12 stops)</option>
-            <option value="nearest_neighbour">Nearest neighbour: greedy (up to 12 stops)</option>
-          </select></div>
-        <label class="check"><input type="checkbox" id="trip" checked> Return to the warehouse</label>
-      </div>
-      <div id="map" aria-label="Map for placing the warehouse and client stops"></div>
+      <p class="sub">Type the warehouse and the client addresses. The shortest route is found with the Held-Karp algorithm (dynamic programming, up to 12 clients).</p>
+      <label for="addr-w">Warehouse address</label>
+      <input id="addr-w" type="text" autocomplete="off" placeholder="1 Dai Co Viet, Hai Ba Trung, Ha Noi">
+      <label for="addr-c">Client addresses, one per line</label>
+      <textarea id="addr-c" rows="5" placeholder="12 Hang Bai, Hoan Kiem, Ha Noi&#10;54 Lieu Giai, Ba Dinh, Ha Noi"></textarea>
+      <label class="check" style="margin-top:1rem"><input type="checkbox" id="trip" checked> Return to the warehouse</label>
       <div class="row">
         <button class="btn" id="run-route" type="button">Find shortest route</button>
-        <button class="ghost" id="undo-stop" type="button">Undo last stop</button>
-        <button class="ghost" id="clear-stops" type="button">Clear map</button>
+        <button class="ghost" id="clear-stops" type="button">Clear</button>
       </div>
       <div id="m-route" role="status"></div>
+      <div id="map" aria-label="Map showing the warehouse and the route"></div>
+      <div id="r-route"></div>
     </div>
   </main>
 </div>

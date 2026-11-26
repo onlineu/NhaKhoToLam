@@ -2,6 +2,8 @@
 import random
 import time
 
+import routing
+
 from sorting import binary_search, heap_sort, insertion_sort, interpolation_search, linear_search, merge_sort, quick_sort
 
 INSERTION_MAX = 8000
@@ -61,3 +63,29 @@ def run(ids, get_item):
     for s in searches:
         s["total_ms"] = round(s["prep_ms"] + s["per_lookup_us"] / 1000, 3)
     return {"n": n, "sorts": sorts, "searches": searches, "targets": len(targets)}
+
+
+ROUTE_SIZES = (4, 6, 8, 9, 10, 12)   # client stops; brute force is skipped above routing.MAX_BRUTE_STOPS
+
+
+def run_routes(seed=2026):
+    """Runs brute force, Held-Karp and nearest neighbour on the same random stops around Hanoi."""
+    sizes = []
+    for n in ROUTE_SIZES:
+        rng = random.Random(seed + n)
+        points = [(rng.uniform(20.95, 21.10), rng.uniform(105.75, 105.90)) for _ in range(n + 1)]
+        dist = routing.haversine_matrix(points)
+        results = []
+        for algo in ("brute_force", "held_karp", "nearest_neighbour"):
+            if algo == "brute_force" and n > routing.MAX_BRUTE_STOPS:
+                results.append({"algorithm": algo, "skipped": True})
+                continue
+            r = routing.solve(algo, dist, True)
+            results.append({"algorithm": algo, "skipped": False, "distance_m": r["distance_m"],
+                            "elapsed_ms": r["elapsed_ms"], "checked": r["checked"]})
+        best = next(r["distance_m"] for r in results if r["algorithm"] == "held_karp")
+        for r in results:
+            if not r["skipped"]:
+                r["gap_pct"] = round((r["distance_m"] - best) / best * 100, 2)
+        sizes.append({"stops": n, "results": results})
+    return sizes

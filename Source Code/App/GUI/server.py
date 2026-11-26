@@ -101,14 +101,14 @@ def headers(resp):
     resp.headers["Referrer-Policy"] = "strict-origin-when-cross-origin"  # OpenStreetMap tiles require a Referer
     resp.headers["Content-Security-Policy"] = (
         "default-src 'self'; script-src 'self' https://unpkg.com; img-src 'self' data: https://tile.openstreetmap.org https://*.tile.openstreetmap.org; "
-        "connect-src 'self' https://router.project-osrm.org; "
+        "connect-src 'self' https://router.project-osrm.org https://nominatim.openstreetmap.org; "
         "style-src 'self' 'unsafe-inline' https://fonts.googleapis.com https://unpkg.com; font-src https://fonts.gstatic.com")
     if request.path.startswith("/api/"):
         resp.headers["Cache-Control"] = "no-store"
     return resp
 
 
-# Sign in
+# Sign In
 @app.post("/api/login")
 def login():
     body = request.get_json(silent=True) or {}
@@ -155,7 +155,7 @@ def new_password():
     return reply(signed_in(resp["AuthenticationResult"]))
 
 
-# API
+# ---------- API: every route forwards to the Lambda ----------
 @app.get("/api/items")
 def list_items():
     return call("list_items", {"page": request.args.get("page", 1), "page_size": request.args.get("page_size", 50)})
@@ -195,3 +195,8 @@ def plan_route():
 @app.post("/api/benchmark")
 def run_benchmark():
     return call("run_benchmark")
+
+
+@app.post("/api/route-benchmark")
+def run_route_benchmark():
+    return call("run_route_benchmark")

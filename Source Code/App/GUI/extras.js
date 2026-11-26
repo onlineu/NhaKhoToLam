@@ -67,20 +67,21 @@ if($('#p-route'))(()=>{
   const _show=show;show=function(t){_show(t);if(t==='route')init()};
   const clearMap=()=>{marks.forEach(m=>m.remove());marks=[];if(line){line.remove();line=null}};
 
-  // Address to coordinates with OpenStreetMap Nominatim (limit: 1 request per second). Demo mode fakes it.
-  async function geocode(text){
-    const key=text.trim().toLowerCase();
-    if(cache.has(key))return cache.get(key);
-    let r=null;
-    if(demo){let h=0;for(const ch of key)h=(h*31+ch.charCodeAt(0))>>>0;r={lat:21.0285+((h%1000)-500)/9000,lng:105.8542+(((h>>>10)%1000)-500)/9000,name:text.trim()}}
-    else{
-      const res=await fetch('https://nominatim.openstreetmap.org/search?format=jsonv2&limit=1&countrycodes=vn&accept-language=en&q='+encodeURIComponent(text));
-      const j=await res.json();if(j[0])r={lat:+j[0].lat,lng:+j[0].lon,name:j[0].display_name};
-      await sleep(1100);
-    }
-    if(r)cache.set(key,r);
-    return r;
+// Address to coordinates through our own server (/api/geocode). Demo mode fakes it.
+async function geocode(text){
+  const key=text.trim().toLowerCase();
+  if(cache.has(key))return cache.get(key);
+  let r=null;
+  if(demo){let h=0;for(const ch of key)h=(h*31+ch.charCodeAt(0))>>>0;r={lat:21.0285+((h%1000)-500)/9000,lng:105.8542+(((h>>>10)%1000)-500)/9000,name:text.trim()}}
+  else{
+    const j=await api('GET','/api/geocode?q='+encodeURIComponent(text));
+    if(j.ok)r=j.data;
+    else if(j.status!==404)throw new Error(j.error.message);
+    await sleep(1100);
   }
+  if(r)cache.set(key,r);
+  return r;
+}
   async function roadMatrix(P){
     try{
       const c=new AbortController(),t=setTimeout(()=>c.abort(),8000);

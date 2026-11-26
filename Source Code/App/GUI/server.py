@@ -13,6 +13,9 @@ import jwt
 from botocore.exceptions import ClientError
 from flask import Flask, jsonify, request, send_from_directory
 
+import urllib.parse
+import urllib.request
+
 REGION = os.environ["AWS_REGION"]
 POOL_ID = os.environ["COGNITO_USER_POOL_ID"]
 CLIENT_ID = os.environ["COGNITO_CLIENT_ID"]
@@ -155,7 +158,7 @@ def new_password():
     return reply(signed_in(resp["AuthenticationResult"]))
 
 
-# ---------- API: every route forwards to the Lambda ----------
+# API: every route forwards to the Lambda 
 @app.get("/api/items")
 def list_items():
     return call("list_items", {"page": request.args.get("page", 1), "page_size": request.args.get("page_size", 50)})
@@ -200,3 +203,33 @@ def run_benchmark():
 @app.post("/api/route-benchmark")
 def run_route_benchmark():
     return call("run_route_benchmark")
+
+_geo_cache = {}
+
+@app.get("/api/geocode")
+def geocode():
+    header = request.headers.get("Authorization", "")
+    if not (header.startswith("Bearer ") and verify(header[7:])):
+        return reply(fail(401, "Your session expired. Sign in again."))
+    q = request.args.get("q", "").strip()[:200]
+    if not q:
+        return reply(fail(400, "Type an address."))
+    key = q.lower()
+    if key not in _geo_cache:
+        url = "https://nominatim.openstreetmap.org/search?" + urllib.parse.urlencode(
+            {"format": "jsonv2", "limit": 1, "countrycodes": "vn", "accept-language": "en", "q": q})
+        req = urllib.request.Request(url, headers={"User-Agent": "NhaKhoToLam/1.0 (mnghiatran04@gmail.com)"})
+        try:
+            with urllib.request.urlopen(req, timeout=8) as r:
+                hits = json.load(r)
+        except Exception:
+            log.exception("Geocode failed")
+            return reply(fail(502, "Address lookup is unavailable. Try again shortly."))
+        if len(_geo_cache) > 2000:
+            _geo_cache.clear()
+        _geo_cache[key] = ({"lat": float(hits[0]["lat"]), "lng": float(hits[0]["lon"]),
+                            "name": hits[0]["display_name"]} if hits else None)
+    hit = _geo_cache[key]
+    if hit is None:
+        return reply(fail(404, f"Address not found: {q}. Add the street, district and city."))
+    return reply({"ok": True, "status": 200, "data": hit})

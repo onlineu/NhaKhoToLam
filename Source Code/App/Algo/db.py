@@ -46,7 +46,7 @@ def _is_condition_failure(err):
     return err.response["Error"]["Code"] == "ConditionalCheckFailedException"
 
 
-# ---------- items ----------
+# Items
 def next_counter_id():
     resp = table("COUNTERS_TABLE").update_item(
         Key={"counter_name": "item_id"},
@@ -71,6 +71,22 @@ def raise_counter_to(value):
         if not _is_condition_failure(err):
             raise
 
+def pull_counter_back(ids):
+    """After a delete: lower the automatic ID counter to the highest ID still in use that is not above it,
+    so the number freed by deleting the newest item is handed out again. Never raises the counter.
+    ids is every ID that is left in the items table."""
+    key = {"counter_name": "item_id"}
+    tbl = table("COUNTERS_TABLE")
+    cur = int(tbl.update_item(Key=key, UpdateExpression="ADD current_value :z", ExpressionAttributeValues={":z": 0},
+                              ReturnValues="ALL_NEW")["Attributes"]["current_value"])   # ALL_NEW always returns the item
+    target = max((i for i in ids if i <= cur), default=0)
+    if target < cur:
+        try:
+            tbl.update_item(Key=key, UpdateExpression="SET current_value = :t", ConditionExpression="current_value = :c",
+                            ExpressionAttributeValues={":t": target, ":c": cur})
+        except ClientError as err:
+            if not _is_condition_failure(err):   # a store changed the counter meanwhile: leave it, a later store repairs itself
+                raise
 
 def put_item(item_id, name, description, location, created_by, quantity=1):
     item = {
@@ -166,7 +182,7 @@ def delete_item(item_id):
         raise
 
 
-# ---------- whitelist / lockdown ----------
+# Whitelist and Lockdown
 def lockdown_active():
     resp = table("WHITELIST_TABLE").get_item(Key={"device_id": "LOCKDOWN"}, ConsistentRead=True)
     return bool(resp.get("Item", {}).get("active", False))

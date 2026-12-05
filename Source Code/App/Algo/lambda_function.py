@@ -172,6 +172,10 @@ def delete_item(user, payload):
         suggest.invalidate()
     except db.ItemNotFoundError:
         return _err(404, "ITEM_NOT_FOUND", "The item does not exist.")
+    try:
+        db.pull_counter_back(db.scan_item_ids())
+    except Exception:
+        logger.exception("Could not pull the ID counter back")   # best effort, the next store repairs it
     return _ok({"deleted": item_id})
 
 

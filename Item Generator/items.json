@@ -1,0 +1,5002 @@
+[
+    {
+        "item_id": 503,
+        "created_at": "2026-12-08T03:54:04.003192+00:00",
+        "created_by": "admin1",
+        "description": "Inventory item: Advanced Tripod",
+        "location": "Office",
+        "name": "Advanced Tripod",
+        "name_lower": "advanced tripod",
+        "quantity": 26
+    },
+    {
+        "item_id": 504,
+        "created_at": "2026-12-08T03:54:04.003208+00:00",
+        "created_by": "admin1",
+        "description": "Inventory item: Ergonomic Lamp",
+        "location": "Warehouse A",
+        "name": "Ergonomic Lamp",
+        "name_lower": "ergonomic lamp",
+        "quantity": 82
+    },
+    {
+        "item_id": 505,
+        "created_at": "2026-12-08T03:54:04.003213+00:00",
+        "created_by": "admin1",
+        "description": "Inventory item: Basic Keyboard",
+        "location": "Warehouse B",
+        "name": "Basic Keyboard",
+        "name_lower": "basic keyboard",
+        "quantity": 25
+    },
+    {
+        "item_id": 506,
+        "created_at": "2026-12-08T03:54:04.003215+00:00",
+        "created_by": "admin1",
+        "description": "Inventory item: Mini Desk",
+        "location": "Warehouse B",
+        "name": "Mini Desk",
+        "name_lower": "mini desk",
+        "quantity": 84
+    },
+    {
+        "item_id": 507,
+        "created_at": "2026-12-08T03:54:04.003217+00:00",
+        "created_by": "admin1",
+        "description": "Inventory item: Portable Headphones",
+        "location": "Office",
+        "name": "Portable Headphones",
+        "name_lower": "portable headphones",
+        "quantity": 17
+    },
+    {
+        "item_id": 508,
+        "created_at": "2026-12-08T03:54:04.003219+00:00",
+        "created_by": "admin1",
+        "description": "Inventory item: Wireless Adapter",
+        "location": "Warehouse A",
+        "name": "Wireless Adapter",
+        "name_lower": "wireless adapter",
+        "quantity": 16
+    },
+    {
+        "item_id": 509,
+        "created_at": "2026-12-08T03:54:04.003221+00:00",
+        "created_by": "admin1",
+        "description": "Inventory item: Industrial Lamp",
+        "location": "Office",
+        "name": "Industrial Lamp",
+        "name_lower": "industrial lamp",
+        "quantity": 66
+    },
+    {
+        "item_id": 510,
+        "created_at": "2026-12-08T03:54:04.003222+00:00",
+        "created_by": "admin1",
+        "description": "Inventory item: Basic Desk",
+        "location": "Office",
+        "name": "Basic Desk",
+        "name_lower": "basic desk",
+        "quantity": 79
+    },
+    {
+        "item_id": 511,
+        "created_at": "2026-12-08T03:54:04.003224+00:00",
+        "created_by": "admin1",
+        "description": "Inventory item: Basic Lamp",
+        "location": "Office",
+        "name": "Basic Lamp",
+        "name_lower": "basic lamp",
+        "quantity": 27
+    },
+    {
+        "item_id": 512,
+        "created_at": "2026-12-08T03:54:04.003225+00:00",
+        "created_by": "admin1",
+        "description": "Inventory item: Basic Tablet",
+        "location": "Warehouse B",
+        "name": "Basic Tablet",
+        "name_lower": "basic tablet",
+        "quantity": 11
+    },
+    {
+        "item_id": 513,
+        "created_at": "2026-12-08T03:54:04.003226+00:00",
+        "created_by": "admin1",
+        "description": "Inventory item: Classic Chair",
+        "location": "Warehouse B",
+        "name": "Classic Chair",
+        "name_lower": "classic chair",
+        "quantity": 96
+    },
+    {
+        "item_id": 514,
+        "created_at": "2026-12-08T03:54:04.003228+00:00",
+        "created_by": "admin1",
+        "description": "Inventory item: Professional Camera",
+        "location": "Warehouse A",
+        "name": "Professional Camera",
+        "name_lower": "professional camera",
+        "quantity": 48
+    },
+    {
+        "item_id": 515,
+        "created_at": "2026-12-08T03:54:04.003230+00:00",
+        "created_by": "admin1",
+        "description": "Inventory item: Standard Hard Drive",
+        "location": "Warehouse A",
+        "name": "Standard Hard Drive",
+        "name_lower": "standard hard drive",
+        "quantity": 58
+    },
+    {
+        "item_id": 516,
+        "created_at": "2026-12-08T03:54:04.003231+00:00",
+        "created_by": "admin1",
+        "description": "Inventory item: Compact Headphones",
+        "location": "Office",
+        "name": "Compact Headphones",
+        "name_lower": "compact headphones",
+        "quantity": 4
+    },
+    {
+        "item_id": 517,
+        "created_at": "2026-12-08T03:54:04.003233+00:00",
+        "created_by": "admin1",
+        "description": "Inventory item: Professional Charger",
+        "location": "Warehouse A",
+        "name": "Professional Charger",
+        "name_lower": "professional charger",
+        "quantity": 30
+    },
+    {
+        "item_id": 518,
+        "created_at": "2026-12-08T03:54:04.003234+00:00",
+        "created_by": "admin1",
+        "description": "Inventory item: Standard Mouse",
+        "location": "Warehouse B",
+        "name": "Standard Mouse",
+        "name_lower": "standard mouse",
+        "quantity": 85
+    },
+    {
+        "item_id": 519,
+        "created_at": "2026-12-08T03:54:04.003235+00:00",
+        "created_by": "admin1",
+        "description": "Inventory item: Premium Charger",
+        "location": "Office",
+        "name": "Premium Charger",
+        "name_lower": "premium charger",
+        "quantity": 16
+    },
+    {
+        "item_id": 520,
+        "created_at": "2026-12-08T03:54:04.003237+00:00",
+        "created_by": "admin1",
+        "description": "Inventory item: Ergonomic Keyboard",
+        "location": "Warehouse B",
+        "name": "Ergonomic Keyboard",
+        "name_lower": "ergonomic keyboard",
+        "quantity": 5
+    },
+    {
+        "item_id": 521,
+        "created_at": "2026-12-08T03:54:04.003238+00:00",
+        "created_by": "admin1",
+        "description": "Inventory item: Rechargeable Chair",
+        "location": "Warehouse B",
+        "name": "Rechargeable Chair",
+        "name_lower": "rechargeable chair",
+        "quantity": 57
+    },
+    {
+        "item_id": 522,
+        "created_at": "2026-12-08T03:54:04.003239+00:00",
+        "created_by": "admin1",
+        "description": "Inventory item: Ergonomic Webcam",
+        "location": "Office",
+        "name": "Ergonomic Webcam",
+        "name_lower": "ergonomic webcam",
+        "quantity": 32
+    },
+    {
+        "item_id": 523,
+        "created_at": "2026-12-08T03:54:04.003241+00:00",
+        "created_by": "admin1",
+        "description": "Inventory item: Lightweight Controller",
+        "location": "Warehouse A",
+        "name": "Lightweight Controller",
+        "name_lower": "lightweight controller",
+        "quantity": 22
+    },
+    {
+        "item_id": 524,
+        "created_at": "2026-12-08T03:54:04.003242+00:00",
+        "created_by": "admin1",
+        "description": "Inventory item: Professional Tablet",
+        "location": "Warehouse A",
+        "name": "Professional Tablet",
+        "name_lower": "professional tablet",
+        "quantity": 65
+    },
+    {
+        "item_id": 525,
+        "created_at": "2026-12-08T03:54:04.003244+00:00",
+        "created_by": "admin1",
+        "description": "Inventory item: Modern Calculator",
+        "location": "Office",
+        "name": "Modern Calculator",
+        "name_lower": "modern calculator",
+        "quantity": 35
+    },
+    {
+        "item_id": 526,
+        "created_at": "2026-12-08T03:54:04.003246+00:00",
+        "created_by": "admin1",
+        "description": "Inventory item: Lightweight Lamp",
+        "location": "Warehouse B",
+        "name": "Lightweight Lamp",
+        "name_lower": "lightweight lamp",
+        "quantity": 30
+    },
+    {
+        "item_id": 527,
+        "created_at": "2026-12-08T03:54:04.003247+00:00",
+        "created_by": "admin1",
+        "description": "Inventory item: Heavy Duty Backpack",
+        "location": "Warehouse B",
+        "name": "Heavy Duty Backpack",
+        "name_lower": "heavy duty backpack",
+        "quantity": 41
+    },
+    {
+        "item_id": 528,
+        "created_at": "2026-12-08T03:54:04.003248+00:00",
+        "created_by": "admin1",
+        "description": "Inventory item: Classic Tablet",
+        "location": "Warehouse A",
+        "name": "Classic Tablet",
+        "name_lower": "classic tablet",
+        "quantity": 76
+    },
+    {
+        "item_id": 529,
+        "created_at": "2026-12-08T03:54:04.003250+00:00",
+        "created_by": "admin1",
+        "description": "Inventory item: Basic Headphones",
+        "location": "Office",
+        "name": "Basic Headphones",
+        "name_lower": "basic headphones",
+        "quantity": 41
+    },
+    {
+        "item_id": 530,
+        "created_at": "2026-12-08T03:54:04.003251+00:00",
+        "created_by": "admin1",
+        "description": "Inventory item: Gaming Camera",
+        "location": "Office",
+        "name": "Gaming Camera",
+        "name_lower": "gaming camera",
+        "quantity": 82
+    },
+    {
+        "item_id": 531,
+        "created_at": "2026-12-08T03:54:04.003252+00:00",
+        "created_by": "admin1",
+        "description": "Inventory item: Universal Controller",
+        "location": "Office",
+        "name": "Universal Controller",
+        "name_lower": "universal controller",
+        "quantity": 88
+    },
+    {
+        "item_id": 532,
+        "created_at": "2026-12-08T03:54:04.003254+00:00",
+        "created_by": "admin1",
+        "description": "Inventory item: Heavy Duty Camera",
+        "location": "Office",
+        "name": "Heavy Duty Camera",
+        "name_lower": "heavy duty camera",
+        "quantity": 72
+    },
+    {
+        "item_id": 533,
+        "created_at": "2026-12-08T03:54:04.003256+00:00",
+        "created_by": "admin1",
+        "description": "Inventory item: Industrial Scanner",
+        "location": "Office",
+        "name": "Industrial Scanner",
+        "name_lower": "industrial scanner",
+        "quantity": 3
+    },
+    {
+        "item_id": 534,
+        "created_at": "2026-12-08T03:54:04.003257+00:00",
+        "created_by": "admin1",
+        "description": "Inventory item: Wireless Power Bank",
+        "location": "Warehouse A",
+        "name": "Wireless Power Bank",
+        "name_lower": "wireless power bank",
+        "quantity": 9
+    },
+    {
+        "item_id": 535,
+        "created_at": "2026-12-08T03:54:04.003258+00:00",
+        "created_by": "admin1",
+        "description": "Inventory item: Professional Adapter",
+        "location": "Warehouse A",
+        "name": "Professional Adapter",
+        "name_lower": "professional adapter",
+        "quantity": 88
+    },
+    {
+        "item_id": 536,
+        "created_at": "2026-12-08T03:54:04.003260+00:00",
+        "created_by": "admin1",
+        "description": "Inventory item: Modern Charger",
+        "location": "Warehouse B",
+        "name": "Modern Charger",
+        "name_lower": "modern charger",
+        "quantity": 20
+    },
+    {
+        "item_id": 537,
+        "created_at": "2026-12-08T03:54:04.003261+00:00",
+        "created_by": "admin1",
+        "description": "Inventory item: Smart Lamp",
+        "location": "Warehouse A",
+        "name": "Smart Lamp",
+        "name_lower": "smart lamp",
+        "quantity": 40
+    },
+    {
+        "item_id": 538,
+        "created_at": "2026-12-08T03:54:04.003262+00:00",
+        "created_by": "admin1",
+        "description": "Inventory item: Mini Speaker",
+        "location": "Warehouse B",
+        "name": "Mini Speaker",
+        "name_lower": "mini speaker",
+        "quantity": 45
+    },
+    {
+        "item_id": 539,
+        "created_at": "2026-12-08T03:54:04.003263+00:00",
+        "created_by": "admin1",
+        "description": "Inventory item: Basic Controller",
+        "location": "Office",
+        "name": "Basic Controller",
+        "name_lower": "basic controller",
+        "quantity": 12
+    },
+    {
+        "item_id": 540,
+        "created_at": "2026-12-08T03:54:04.003265+00:00",
+        "created_by": "admin1",
+        "description": "Inventory item: Heavy Duty Monitor",
+        "location": "Office",
+        "name": "Heavy Duty Monitor",
+        "name_lower": "heavy duty monitor",
+        "quantity": 1
+    },
+    {
+        "item_id": 541,
+        "created_at": "2026-12-08T03:54:04.003266+00:00",
+        "created_by": "admin1",
+        "description": "Inventory item: Digital Laptop",
+        "location": "Office",
+        "name": "Digital Laptop",
+        "name_lower": "digital laptop",
+        "quantity": 71
+    },
+    {
+        "item_id": 542,
+        "created_at": "2026-12-08T03:54:04.003268+00:00",
+        "created_by": "admin1",
+        "description": "Inventory item: Advanced Scanner",
+        "location": "Warehouse A",
+        "name": "Advanced Scanner",
+        "name_lower": "advanced scanner",
+        "quantity": 94
+    },
+    {
+        "item_id": 543,
+        "created_at": "2026-12-08T03:54:04.003269+00:00",
+        "created_by": "admin1",
+        "description": "Inventory item: Classic Adapter",
+        "location": "Office",
+        "name": "Classic Adapter",
+        "name_lower": "classic adapter",
+        "quantity": 75
+    },
+    {
+        "item_id": 544,
+        "created_at": "2026-12-08T03:54:04.003271+00:00",
+        "created_by": "admin1",
+        "description": "Inventory item: Universal Calculator",
+        "location": "Warehouse A",
+        "name": "Universal Calculator",
+        "name_lower": "universal calculator",
+        "quantity": 30
+    },
+    {
+        "item_id": 545,
+        "created_at": "2026-12-08T03:54:04.003272+00:00",
+        "created_by": "admin1",
+        "description": "Inventory item: Universal Desk",
+        "location": "Warehouse A",
+        "name": "Universal Desk",
+        "name_lower": "universal desk",
+        "quantity": 17
+    },
+    {
+        "item_id": 546,
+        "created_at": "2026-12-08T03:54:04.003274+00:00",
+        "created_by": "admin1",
+        "description": "Inventory item: Basic Camera",
+        "location": "Warehouse A",
+        "name": "Basic Camera",
+        "name_lower": "basic camera",
+        "quantity": 69
+    },
+    {
+        "item_id": 547,
+        "created_at": "2026-12-08T03:54:04.003275+00:00",
+        "created_by": "admin1",
+        "description": "Inventory item: Compact Printer",
+        "location": "Office",
+        "name": "Compact Printer",
+        "name_lower": "compact printer",
+        "quantity": 31
+    },
+    {
+        "item_id": 548,
+        "created_at": "2026-12-08T03:54:04.003276+00:00",
+        "created_by": "admin1",
+        "description": "Inventory item: Smart Tablet",
+        "location": "Office",
+        "name": "Smart Tablet",
+        "name_lower": "smart tablet",
+        "quantity": 44
+    },
+    {
+        "item_id": 549,
+        "created_at": "2026-12-08T03:54:04.003278+00:00",
+        "created_by": "admin1",
+        "description": "Inventory item: Professional Controller",
+        "location": "Warehouse A",
+        "name": "Professional Controller",
+        "name_lower": "professional controller",
+        "quantity": 70
+    },
+    {
+        "item_id": 550,
+        "created_at": "2026-12-08T03:54:04.003279+00:00",
+        "created_by": "admin1",
+        "description": "Inventory item: Rechargeable Phone",
+        "location": "Warehouse A",
+        "name": "Rechargeable Phone",
+        "name_lower": "rechargeable phone",
+        "quantity": 12
+    },
+    {
+        "item_id": 551,
+        "created_at": "2026-12-08T03:54:04.003281+00:00",
+        "created_by": "admin1",
+        "description": "Inventory item: Universal Flash Drive",
+        "location": "Warehouse B",
+        "name": "Universal Flash Drive",
+        "name_lower": "universal flash drive",
+        "quantity": 15
+    },
+    {
+        "item_id": 552,
+        "created_at": "2026-12-08T03:54:04.003282+00:00",
+        "created_by": "admin1",
+        "description": "Inventory item: Gaming Controller",
+        "location": "Warehouse A",
+        "name": "Gaming Controller",
+        "name_lower": "gaming controller",
+        "quantity": 81
+    },
+    {
+        "item_id": 553,
+        "created_at": "2026-12-08T03:54:04.003284+00:00",
+        "created_by": "admin1",
+        "description": "Inventory item: Rechargeable Webcam",
+        "location": "Office",
+        "name": "Rechargeable Webcam",
+        "name_lower": "rechargeable webcam",
+        "quantity": 87
+    },
+    {
+        "item_id": 554,
+        "created_at": "2026-12-08T03:54:04.003285+00:00",
+        "created_by": "admin1",
+        "description": "Inventory item: Smart Headphones",
+        "location": "Warehouse B",
+        "name": "Smart Headphones",
+        "name_lower": "smart headphones",
+        "quantity": 44
+    },
+    {
+        "item_id": 555,
+        "created_at": "2026-12-08T03:54:04.003286+00:00",
+        "created_by": "admin1",
+        "description": "Inventory item: Professional Laptop",
+        "location": "Office",
+        "name": "Professional Laptop",
+        "name_lower": "professional laptop",
+        "quantity": 24
+    },
+    {
+        "item_id": 556,
+        "created_at": "2026-12-08T03:54:04.003287+00:00",
+        "created_by": "admin1",
+        "description": "Inventory item: Premium Camera",
+        "location": "Warehouse A",
+        "name": "Premium Camera",
+        "name_lower": "premium camera",
+        "quantity": 14
+    },
+    {
+        "item_id": 557,
+        "created_at": "2026-12-08T03:54:04.003289+00:00",
+        "created_by": "admin1",
+        "description": "Inventory item: Classic Scanner",
+        "location": "Warehouse B",
+        "name": "Classic Scanner",
+        "name_lower": "classic scanner",
+        "quantity": 62
+    },
+    {
+        "item_id": 558,
+        "created_at": "2026-12-08T03:54:04.003290+00:00",
+        "created_by": "admin1",
+        "description": "Inventory item: Digital Projector",
+        "location": "Warehouse B",
+        "name": "Digital Projector",
+        "name_lower": "digital projector",
+        "quantity": 39
+    },
+    {
+        "item_id": 559,
+        "created_at": "2026-12-08T03:54:04.003291+00:00",
+        "created_by": "admin1",
+        "description": "Inventory item: Universal USB Cable",
+        "location": "Warehouse B",
+        "name": "Universal USB Cable",
+        "name_lower": "universal usb cable",
+        "quantity": 17
+    },
+    {
+        "item_id": 560,
+        "created_at": "2026-12-08T03:54:04.003292+00:00",
+        "created_by": "admin1",
+        "description": "Inventory item: Basic USB Cable",
+        "location": "Office",
+        "name": "Basic USB Cable",
+        "name_lower": "basic usb cable",
+        "quantity": 87
+    },
+    {
+        "item_id": 561,
+        "created_at": "2026-12-08T03:54:04.003294+00:00",
+        "created_by": "admin1",
+        "description": "Inventory item: Smart Fan",
+        "location": "Office",
+        "name": "Smart Fan",
+        "name_lower": "smart fan",
+        "quantity": 68
+    },
+    {
+        "item_id": 562,
+        "created_at": "2026-12-08T03:54:04.003295+00:00",
+        "created_by": "admin1",
+        "description": "Inventory item: Ergonomic Router",
+        "location": "Office",
+        "name": "Ergonomic Router",
+        "name_lower": "ergonomic router",
+        "quantity": 38
+    },
+    {
+        "item_id": 563,
+        "created_at": "2026-12-08T03:54:04.003296+00:00",
+        "created_by": "admin1",
+        "description": "Inventory item: Industrial Keyboard",
+        "location": "Warehouse B",
+        "name": "Industrial Keyboard",
+        "name_lower": "industrial keyboard",
+        "quantity": 70
+    },
+    {
+        "item_id": 564,
+        "created_at": "2026-12-08T03:54:04.003297+00:00",
+        "created_by": "admin1",
+        "description": "Inventory item: Classic Laptop",
+        "location": "Office",
+        "name": "Classic Laptop",
+        "name_lower": "classic laptop",
+        "quantity": 90
+    },
+    {
+        "item_id": 565,
+        "created_at": "2026-12-08T03:54:04.003299+00:00",
+        "created_by": "admin1",
+        "description": "Inventory item: Gaming Backpack",
+        "location": "Warehouse B",
+        "name": "Gaming Backpack",
+        "name_lower": "gaming backpack",
+        "quantity": 85
+    },
+    {
+        "item_id": 566,
+        "created_at": "2026-12-08T03:54:04.003300+00:00",
+        "created_by": "admin1",
+        "description": "Inventory item: Ergonomic Monitor",
+        "location": "Warehouse B",
+        "name": "Ergonomic Monitor",
+        "name_lower": "ergonomic monitor",
+        "quantity": 12
+    },
+    {
+        "item_id": 567,
+        "created_at": "2026-12-08T03:54:04.003301+00:00",
+        "created_by": "admin1",
+        "description": "Inventory item: Wireless Camera",
+        "location": "Warehouse A",
+        "name": "Wireless Camera",
+        "name_lower": "wireless camera",
+        "quantity": 79
+    },
+    {
+        "item_id": 568,
+        "created_at": "2026-12-08T03:54:04.003303+00:00",
+        "created_by": "admin1",
+        "description": "Inventory item: Mini Adapter",
+        "location": "Warehouse B",
+        "name": "Mini Adapter",
+        "name_lower": "mini adapter",
+        "quantity": 24
+    },
+    {
+        "item_id": 569,
+        "created_at": "2026-12-08T03:54:04.003304+00:00",
+        "created_by": "admin1",
+        "description": "Inventory item: Classic Projector",
+        "location": "Warehouse B",
+        "name": "Classic Projector",
+        "name_lower": "classic projector",
+        "quantity": 77
+    },
+    {
+        "item_id": 570,
+        "created_at": "2026-12-08T03:54:04.003306+00:00",
+        "created_by": "admin1",
+        "description": "Inventory item: Compact Flash Drive",
+        "location": "Warehouse A",
+        "name": "Compact Flash Drive",
+        "name_lower": "compact flash drive",
+        "quantity": 70
+    },
+    {
+        "item_id": 571,
+        "created_at": "2026-12-08T03:54:04.003307+00:00",
+        "created_by": "admin1",
+        "description": "Inventory item: Heavy Duty Adapter",
+        "location": "Warehouse B",
+        "name": "Heavy Duty Adapter",
+        "name_lower": "heavy duty adapter",
+        "quantity": 3
+    },
+    {
+        "item_id": 572,
+        "created_at": "2026-12-08T03:54:04.003308+00:00",
+        "created_by": "admin1",
+        "description": "Inventory item: Professional Phone",
+        "location": "Warehouse A",
+        "name": "Professional Phone",
+        "name_lower": "professional phone",
+        "quantity": 60
+    },
+    {
+        "item_id": 573,
+        "created_at": "2026-12-08T03:54:04.003310+00:00",
+        "created_by": "admin1",
+        "description": "Inventory item: Standard Calculator",
+        "location": "Warehouse B",
+        "name": "Standard Calculator",
+        "name_lower": "standard calculator",
+        "quantity": 81
+    },
+    {
+        "item_id": 574,
+        "created_at": "2026-12-08T03:54:04.003311+00:00",
+        "created_by": "admin1",
+        "description": "Inventory item: Digital Mouse",
+        "location": "Warehouse B",
+        "name": "Digital Mouse",
+        "name_lower": "digital mouse",
+        "quantity": 43
+    },
+    {
+        "item_id": 575,
+        "created_at": "2026-12-08T03:54:04.003312+00:00",
+        "created_by": "admin1",
+        "description": "Inventory item: Industrial Phone",
+        "location": "Warehouse A",
+        "name": "Industrial Phone",
+        "name_lower": "industrial phone",
+        "quantity": 42
+    },
+    {
+        "item_id": 576,
+        "created_at": "2026-12-08T03:54:04.003313+00:00",
+        "created_by": "admin1",
+        "description": "Inventory item: Industrial Webcam",
+        "location": "Warehouse B",
+        "name": "Industrial Webcam",
+        "name_lower": "industrial webcam",
+        "quantity": 25
+    },
+    {
+        "item_id": 577,
+        "created_at": "2026-12-08T03:54:04.003315+00:00",
+        "created_by": "admin1",
+        "description": "Inventory item: Wireless Tablet",
+        "location": "Office",
+        "name": "Wireless Tablet",
+        "name_lower": "wireless tablet",
+        "quantity": 61
+    },
+    {
+        "item_id": 578,
+        "created_at": "2026-12-08T03:54:04.003316+00:00",
+        "created_by": "admin1",
+        "description": "Inventory item: Industrial Desk",
+        "location": "Office",
+        "name": "Industrial Desk",
+        "name_lower": "industrial desk",
+        "quantity": 26
+    },
+    {
+        "item_id": 579,
+        "created_at": "2026-12-08T03:54:04.003317+00:00",
+        "created_by": "admin1",
+        "description": "Inventory item: Lightweight Printer",
+        "location": "Warehouse B",
+        "name": "Lightweight Printer",
+        "name_lower": "lightweight printer",
+        "quantity": 91
+    },
+    {
+        "item_id": 580,
+        "created_at": "2026-12-08T03:54:04.003319+00:00",
+        "created_by": "admin1",
+        "description": "Inventory item: Digital Controller",
+        "location": "Warehouse B",
+        "name": "Digital Controller",
+        "name_lower": "digital controller",
+        "quantity": 75
+    },
+    {
+        "item_id": 581,
+        "created_at": "2026-12-08T03:54:04.003321+00:00",
+        "created_by": "admin1",
+        "description": "Inventory item: Premium Phone",
+        "location": "Office",
+        "name": "Premium Phone",
+        "name_lower": "premium phone",
+        "quantity": 63
+    },
+    {
+        "item_id": 582,
+        "created_at": "2026-12-08T03:54:04.003322+00:00",
+        "created_by": "admin1",
+        "description": "Inventory item: Industrial Backpack",
+        "location": "Warehouse A",
+        "name": "Industrial Backpack",
+        "name_lower": "industrial backpack",
+        "quantity": 44
+    },
+    {
+        "item_id": 583,
+        "created_at": "2026-12-08T03:54:04.003323+00:00",
+        "created_by": "admin1",
+        "description": "Inventory item: Basic Power Bank",
+        "location": "Warehouse A",
+        "name": "Basic Power Bank",
+        "name_lower": "basic power bank",
+        "quantity": 71
+    },
+    {
+        "item_id": 584,
+        "created_at": "2026-12-08T03:54:04.003325+00:00",
+        "created_by": "admin1",
+        "description": "Inventory item: Professional Speaker",
+        "location": "Warehouse A",
+        "name": "Professional Speaker",
+        "name_lower": "professional speaker",
+        "quantity": 38
+    },
+    {
+        "item_id": 585,
+        "created_at": "2026-12-08T03:54:04.003326+00:00",
+        "created_by": "admin1",
+        "description": "Inventory item: Advanced Calculator",
+        "location": "Warehouse A",
+        "name": "Advanced Calculator",
+        "name_lower": "advanced calculator",
+        "quantity": 30
+    },
+    {
+        "item_id": 586,
+        "created_at": "2026-12-08T03:54:04.003327+00:00",
+        "created_by": "admin1",
+        "description": "Inventory item: Mini Monitor",
+        "location": "Warehouse A",
+        "name": "Mini Monitor",
+        "name_lower": "mini monitor",
+        "quantity": 79
+    },
+    {
+        "item_id": 587,
+        "created_at": "2026-12-08T03:54:04.003329+00:00",
+        "created_by": "admin1",
+        "description": "Inventory item: Smart Hard Drive",
+        "location": "Warehouse A",
+        "name": "Smart Hard Drive",
+        "name_lower": "smart hard drive",
+        "quantity": 97
+    },
+    {
+        "item_id": 588,
+        "created_at": "2026-12-08T03:54:04.003330+00:00",
+        "created_by": "admin1",
+        "description": "Inventory item: Ergonomic Adapter",
+        "location": "Warehouse A",
+        "name": "Ergonomic Adapter",
+        "name_lower": "ergonomic adapter",
+        "quantity": 73
+    },
+    {
+        "item_id": 589,
+        "created_at": "2026-12-08T03:54:04.003331+00:00",
+        "created_by": "admin1",
+        "description": "Inventory item: Advanced Headphones",
+        "location": "Office",
+        "name": "Advanced Headphones",
+        "name_lower": "advanced headphones",
+        "quantity": 17
+    },
+    {
+        "item_id": 590,
+        "created_at": "2026-12-08T03:54:04.003333+00:00",
+        "created_by": "admin1",
+        "description": "Inventory item: Advanced Lamp",
+        "location": "Office",
+        "name": "Advanced Lamp",
+        "name_lower": "advanced lamp",
+        "quantity": 24
+    },
+    {
+        "item_id": 591,
+        "created_at": "2026-12-08T03:54:04.003334+00:00",
+        "created_by": "admin1",
+        "description": "Inventory item: Ergonomic Laptop",
+        "location": "Warehouse A",
+        "name": "Ergonomic Laptop",
+        "name_lower": "ergonomic laptop",
+        "quantity": 69
+    },
+    {
+        "item_id": 592,
+        "created_at": "2026-12-08T03:54:04.003335+00:00",
+        "created_by": "admin1",
+        "description": "Inventory item: Mini Charger",
+        "location": "Warehouse A",
+        "name": "Mini Charger",
+        "name_lower": "mini charger",
+        "quantity": 14
+    },
+    {
+        "item_id": 593,
+        "created_at": "2026-12-08T03:54:04.003336+00:00",
+        "created_by": "admin1",
+        "description": "Inventory item: Rechargeable Tripod",
+        "location": "Office",
+        "name": "Rechargeable Tripod",
+        "name_lower": "rechargeable tripod",
+        "quantity": 85
+    },
+    {
+        "item_id": 594,
+        "created_at": "2026-12-08T03:54:04.003337+00:00",
+        "created_by": "admin1",
+        "description": "Inventory item: Heavy Duty Desk",
+        "location": "Warehouse B",
+        "name": "Heavy Duty Desk",
+        "name_lower": "heavy duty desk",
+        "quantity": 13
+    },
+    {
+        "item_id": 595,
+        "created_at": "2026-12-08T03:54:04.003339+00:00",
+        "created_by": "admin1",
+        "description": "Inventory item: Premium Lamp",
+        "location": "Warehouse B",
+        "name": "Premium Lamp",
+        "name_lower": "premium lamp",
+        "quantity": 70
+    },
+    {
+        "item_id": 596,
+        "created_at": "2026-12-08T03:54:04.003340+00:00",
+        "created_by": "admin1",
+        "description": "Inventory item: Lightweight Projector",
+        "location": "Warehouse A",
+        "name": "Lightweight Projector",
+        "name_lower": "lightweight projector",
+        "quantity": 72
+    },
+    {
+        "item_id": 597,
+        "created_at": "2026-12-08T03:54:04.003341+00:00",
+        "created_by": "admin1",
+        "description": "Inventory item: Wireless Printer",
+        "location": "Warehouse A",
+        "name": "Wireless Printer",
+        "name_lower": "wireless printer",
+        "quantity": 90
+    },
+    {
+        "item_id": 598,
+        "created_at": "2026-12-08T03:54:04.003343+00:00",
+        "created_by": "admin1",
+        "description": "Inventory item: Rechargeable Fan",
+        "location": "Warehouse A",
+        "name": "Rechargeable Fan",
+        "name_lower": "rechargeable fan",
+        "quantity": 51
+    },
+    {
+        "item_id": 599,
+        "created_at": "2026-12-08T03:54:04.003344+00:00",
+        "created_by": "admin1",
+        "description": "Inventory item: Rechargeable Router",
+        "location": "Warehouse B",
+        "name": "Rechargeable Router",
+        "name_lower": "rechargeable router",
+        "quantity": 78
+    },
+    {
+        "item_id": 600,
+        "created_at": "2026-12-08T03:54:04.003346+00:00",
+        "created_by": "admin1",
+        "description": "Inventory item: Universal Keyboard",
+        "location": "Warehouse B",
+        "name": "Universal Keyboard",
+        "name_lower": "universal keyboard",
+        "quantity": 5
+    },
+    {
+        "item_id": 601,
+        "created_at": "2026-12-08T03:54:04.003347+00:00",
+        "created_by": "admin1",
+        "description": "Inventory item: Portable Calculator",
+        "location": "Warehouse A",
+        "name": "Portable Calculator",
+        "name_lower": "portable calculator",
+        "quantity": 41
+    },
+    {
+        "item_id": 602,
+        "created_at": "2026-12-08T03:54:04.003349+00:00",
+        "created_by": "admin1",
+        "description": "Inventory item: Mini Controller",
+        "location": "Warehouse A",
+        "name": "Mini Controller",
+        "name_lower": "mini controller",
+        "quantity": 26
+    },
+    {
+        "item_id": 603,
+        "created_at": "2026-12-08T03:54:04.003350+00:00",
+        "created_by": "admin1",
+        "description": "Inventory item: Portable Lamp",
+        "location": "Warehouse A",
+        "name": "Portable Lamp",
+        "name_lower": "portable lamp",
+        "quantity": 63
+    },
+    {
+        "item_id": 604,
+        "created_at": "2026-12-08T03:54:04.003352+00:00",
+        "created_by": "admin1",
+        "description": "Inventory item: Compact Desk",
+        "location": "Office",
+        "name": "Compact Desk",
+        "name_lower": "compact desk",
+        "quantity": 2
+    },
+    {
+        "item_id": 605,
+        "created_at": "2026-12-08T03:54:04.003353+00:00",
+        "created_by": "admin1",
+        "description": "Inventory item: Advanced Desk",
+        "location": "Warehouse A",
+        "name": "Advanced Desk",
+        "name_lower": "advanced desk",
+        "quantity": 80
+    },
+    {
+        "item_id": 606,
+        "created_at": "2026-12-08T03:54:04.003354+00:00",
+        "created_by": "admin1",
+        "description": "Inventory item: Standard Charger",
+        "location": "Warehouse A",
+        "name": "Standard Charger",
+        "name_lower": "standard charger",
+        "quantity": 30
+    },
+    {
+        "item_id": 607,
+        "created_at": "2026-12-08T03:54:04.003355+00:00",
+        "created_by": "admin1",
+        "description": "Inventory item: Heavy Duty Tablet",
+        "location": "Office",
+        "name": "Heavy Duty Tablet",
+        "name_lower": "heavy duty tablet",
+        "quantity": 76
+    },
+    {
+        "item_id": 608,
+        "created_at": "2026-12-08T03:54:04.003357+00:00",
+        "created_by": "admin1",
+        "description": "Inventory item: Heavy Duty Speaker",
+        "location": "Warehouse B",
+        "name": "Heavy Duty Speaker",
+        "name_lower": "heavy duty speaker",
+        "quantity": 42
+    },
+    {
+        "item_id": 609,
+        "created_at": "2026-12-08T03:54:04.003358+00:00",
+        "created_by": "admin1",
+        "description": "Inventory item: Universal Laptop",
+        "location": "Office",
+        "name": "Universal Laptop",
+        "name_lower": "universal laptop",
+        "quantity": 39
+    },
+    {
+        "item_id": 610,
+        "created_at": "2026-12-08T03:54:04.003359+00:00",
+        "created_by": "admin1",
+        "description": "Inventory item: Ergonomic Desk",
+        "location": "Warehouse A",
+        "name": "Ergonomic Desk",
+        "name_lower": "ergonomic desk",
+        "quantity": 24
+    },
+    {
+        "item_id": 611,
+        "created_at": "2026-12-08T03:54:04.003360+00:00",
+        "created_by": "admin1",
+        "description": "Inventory item: Standard Phone",
+        "location": "Warehouse B",
+        "name": "Standard Phone",
+        "name_lower": "standard phone",
+        "quantity": 52
+    },
+    {
+        "item_id": 612,
+        "created_at": "2026-12-08T03:54:04.003362+00:00",
+        "created_by": "admin1",
+        "description": "Inventory item: Universal Tablet",
+        "location": "Warehouse B",
+        "name": "Universal Tablet",
+        "name_lower": "universal tablet",
+        "quantity": 99
+    },
+    {
+        "item_id": 613,
+        "created_at": "2026-12-08T03:54:04.003363+00:00",
+        "created_by": "admin1",
+        "description": "Inventory item: Ergonomic Scanner",
+        "location": "Office",
+        "name": "Ergonomic Scanner",
+        "name_lower": "ergonomic scanner",
+        "quantity": 13
+    },
+    {
+        "item_id": 614,
+        "created_at": "2026-12-08T03:54:04.003365+00:00",
+        "created_by": "admin1",
+        "description": "Inventory item: Standard Scanner",
+        "location": "Warehouse A",
+        "name": "Standard Scanner",
+        "name_lower": "standard scanner",
+        "quantity": 27
+    },
+    {
+        "item_id": 615,
+        "created_at": "2026-12-08T03:54:04.003366+00:00",
+        "created_by": "admin1",
+        "description": "Inventory item: Wireless Router",
+        "location": "Warehouse B",
+        "name": "Wireless Router",
+        "name_lower": "wireless router",
+        "quantity": 23
+    },
+    {
+        "item_id": 616,
+        "created_at": "2026-12-08T03:54:04.003367+00:00",
+        "created_by": "admin1",
+        "description": "Inventory item: Ergonomic Microphone",
+        "location": "Warehouse B",
+        "name": "Ergonomic Microphone",
+        "name_lower": "ergonomic microphone",
+        "quantity": 76
+    },
+    {
+        "item_id": 617,
+        "created_at": "2026-12-08T03:54:04.003368+00:00",
+        "created_by": "admin1",
+        "description": "Inventory item: Industrial Adapter",
+        "location": "Office",
+        "name": "Industrial Adapter",
+        "name_lower": "industrial adapter",
+        "quantity": 51
+    },
+    {
+        "item_id": 618,
+        "created_at": "2026-12-08T03:54:04.003369+00:00",
+        "created_by": "admin1",
+        "description": "Inventory item: Compact Keyboard",
+        "location": "Warehouse B",
+        "name": "Compact Keyboard",
+        "name_lower": "compact keyboard",
+        "quantity": 27
+    },
+    {
+        "item_id": 619,
+        "created_at": "2026-12-08T03:54:04.003371+00:00",
+        "created_by": "admin1",
+        "description": "Inventory item: Universal Adapter",
+        "location": "Warehouse B",
+        "name": "Universal Adapter",
+        "name_lower": "universal adapter",
+        "quantity": 32
+    },
+    {
+        "item_id": 620,
+        "created_at": "2026-12-08T03:54:04.003372+00:00",
+        "created_by": "admin1",
+        "description": "Inventory item: Wireless Mouse",
+        "location": "Warehouse A",
+        "name": "Wireless Mouse",
+        "name_lower": "wireless mouse",
+        "quantity": 39
+    },
+    {
+        "item_id": 621,
+        "created_at": "2026-12-08T03:54:04.003373+00:00",
+        "created_by": "admin1",
+        "description": "Inventory item: Mini Printer",
+        "location": "Warehouse B",
+        "name": "Mini Printer",
+        "name_lower": "mini printer",
+        "quantity": 72
+    },
+    {
+        "item_id": 622,
+        "created_at": "2026-12-08T03:54:04.003375+00:00",
+        "created_by": "admin1",
+        "description": "Inventory item: Modern Notebook",
+        "location": "Warehouse B",
+        "name": "Modern Notebook",
+        "name_lower": "modern notebook",
+        "quantity": 42
+    },
+    {
+        "item_id": 623,
+        "created_at": "2026-12-08T03:54:04.003376+00:00",
+        "created_by": "admin1",
+        "description": "Inventory item: Premium Backpack",
+        "location": "Warehouse B",
+        "name": "Premium Backpack",
+        "name_lower": "premium backpack",
+        "quantity": 8
+    },
+    {
+        "item_id": 624,
+        "created_at": "2026-12-08T03:54:04.003377+00:00",
+        "created_by": "admin1",
+        "description": "Inventory item: Digital Camera",
+        "location": "Warehouse B",
+        "name": "Digital Camera",
+        "name_lower": "digital camera",
+        "quantity": 73
+    },
+    {
+        "item_id": 625,
+        "created_at": "2026-12-08T03:54:04.003378+00:00",
+        "created_by": "admin1",
+        "description": "Inventory item: Premium Printer",
+        "location": "Warehouse B",
+        "name": "Premium Printer",
+        "name_lower": "premium printer",
+        "quantity": 40
+    },
+    {
+        "item_id": 626,
+        "created_at": "2026-12-08T03:54:04.003380+00:00",
+        "created_by": "admin1",
+        "description": "Inventory item: Mini Phone",
+        "location": "Warehouse B",
+        "name": "Mini Phone",
+        "name_lower": "mini phone",
+        "quantity": 71
+    },
+    {
+        "item_id": 627,
+        "created_at": "2026-12-08T03:54:04.003381+00:00",
+        "created_by": "admin1",
+        "description": "Inventory item: Lightweight Adapter",
+        "location": "Warehouse A",
+        "name": "Lightweight Adapter",
+        "name_lower": "lightweight adapter",
+        "quantity": 33
+    },
+    {
+        "item_id": 628,
+        "created_at": "2026-12-08T03:54:04.003382+00:00",
+        "created_by": "admin1",
+        "description": "Inventory item: Professional USB Cable",
+        "location": "Warehouse B",
+        "name": "Professional USB Cable",
+        "name_lower": "professional usb cable",
+        "quantity": 25
+    },
+    {
+        "item_id": 629,
+        "created_at": "2026-12-08T03:54:04.003384+00:00",
+        "created_by": "admin1",
+        "description": "Inventory item: Rechargeable Charger",
+        "location": "Office",
+        "name": "Rechargeable Charger",
+        "name_lower": "rechargeable charger",
+        "quantity": 11
+    },
+    {
+        "item_id": 630,
+        "created_at": "2026-12-08T03:54:04.003385+00:00",
+        "created_by": "admin1",
+        "description": "Inventory item: Lightweight Fan",
+        "location": "Office",
+        "name": "Lightweight Fan",
+        "name_lower": "lightweight fan",
+        "quantity": 13
+    },
+    {
+        "item_id": 631,
+        "created_at": "2026-12-08T03:54:04.003386+00:00",
+        "created_by": "admin1",
+        "description": "Inventory item: Portable Phone",
+        "location": "Warehouse A",
+        "name": "Portable Phone",
+        "name_lower": "portable phone",
+        "quantity": 40
+    },
+    {
+        "item_id": 632,
+        "created_at": "2026-12-08T03:54:04.003387+00:00",
+        "created_by": "admin1",
+        "description": "Inventory item: Modern Scanner",
+        "location": "Office",
+        "name": "Modern Scanner",
+        "name_lower": "modern scanner",
+        "quantity": 21
+    },
+    {
+        "item_id": 633,
+        "created_at": "2026-12-08T03:54:04.003389+00:00",
+        "created_by": "admin1",
+        "description": "Inventory item: Standard Webcam",
+        "location": "Office",
+        "name": "Standard Webcam",
+        "name_lower": "standard webcam",
+        "quantity": 3
+    },
+    {
+        "item_id": 634,
+        "created_at": "2026-12-08T03:54:04.003390+00:00",
+        "created_by": "admin1",
+        "description": "Inventory item: Modern Desk",
+        "location": "Warehouse B",
+        "name": "Modern Desk",
+        "name_lower": "modern desk",
+        "quantity": 73
+    },
+    {
+        "item_id": 635,
+        "created_at": "2026-12-08T03:54:04.003391+00:00",
+        "created_by": "admin1",
+        "description": "Inventory item: Lightweight Tablet",
+        "location": "Office",
+        "name": "Lightweight Tablet",
+        "name_lower": "lightweight tablet",
+        "quantity": 32
+    },
+    {
+        "item_id": 636,
+        "created_at": "2026-12-08T03:54:04.003392+00:00",
+        "created_by": "admin1",
+        "description": "Inventory item: Portable Notebook",
+        "location": "Warehouse A",
+        "name": "Portable Notebook",
+        "name_lower": "portable notebook",
+        "quantity": 54
+    },
+    {
+        "item_id": 637,
+        "created_at": "2026-12-08T03:54:04.003393+00:00",
+        "created_by": "admin1",
+        "description": "Inventory item: Heavy Duty Projector",
+        "location": "Office",
+        "name": "Heavy Duty Projector",
+        "name_lower": "heavy duty projector",
+        "quantity": 80
+    },
+    {
+        "item_id": 638,
+        "created_at": "2026-12-08T03:54:04.003395+00:00",
+        "created_by": "admin1",
+        "description": "Inventory item: Advanced Router",
+        "location": "Office",
+        "name": "Advanced Router",
+        "name_lower": "advanced router",
+        "quantity": 62
+    },
+    {
+        "item_id": 639,
+        "created_at": "2026-12-08T03:54:04.003396+00:00",
+        "created_by": "admin1",
+        "description": "Inventory item: Compact Controller",
+        "location": "Office",
+        "name": "Compact Controller",
+        "name_lower": "compact controller",
+        "quantity": 74
+    },
+    {
+        "item_id": 640,
+        "created_at": "2026-12-08T03:54:04.003397+00:00",
+        "created_by": "admin1",
+        "description": "Inventory item: Industrial Microphone",
+        "location": "Office",
+        "name": "Industrial Microphone",
+        "name_lower": "industrial microphone",
+        "quantity": 62
+    },
+    {
+        "item_id": 641,
+        "created_at": "2026-12-08T03:54:04.003398+00:00",
+        "created_by": "admin1",
+        "description": "Inventory item: Smart Speaker",
+        "location": "Warehouse A",
+        "name": "Smart Speaker",
+        "name_lower": "smart speaker",
+        "quantity": 4
+    },
+    {
+        "item_id": 642,
+        "created_at": "2026-12-08T03:54:04.003400+00:00",
+        "created_by": "admin1",
+        "description": "Inventory item: Classic Calculator",
+        "location": "Warehouse A",
+        "name": "Classic Calculator",
+        "name_lower": "classic calculator",
+        "quantity": 58
+    },
+    {
+        "item_id": 643,
+        "created_at": "2026-12-08T03:54:04.003401+00:00",
+        "created_by": "admin1",
+        "description": "Inventory item: Portable Monitor",
+        "location": "Warehouse B",
+        "name": "Portable Monitor",
+        "name_lower": "portable monitor",
+        "quantity": 43
+    },
+    {
+        "item_id": 644,
+        "created_at": "2026-12-08T03:54:04.003402+00:00",
+        "created_by": "admin1",
+        "description": "Inventory item: Portable Scanner",
+        "location": "Warehouse B",
+        "name": "Portable Scanner",
+        "name_lower": "portable scanner",
+        "quantity": 82
+    },
+    {
+        "item_id": 645,
+        "created_at": "2026-12-08T03:54:04.003403+00:00",
+        "created_by": "admin1",
+        "description": "Inventory item: Smart Router",
+        "location": "Office",
+        "name": "Smart Router",
+        "name_lower": "smart router",
+        "quantity": 75
+    },
+    {
+        "item_id": 646,
+        "created_at": "2026-12-08T03:54:04.003405+00:00",
+        "created_by": "admin1",
+        "description": "Inventory item: Smart Flash Drive",
+        "location": "Warehouse A",
+        "name": "Smart Flash Drive",
+        "name_lower": "smart flash drive",
+        "quantity": 30
+    },
+    {
+        "item_id": 647,
+        "created_at": "2026-12-08T03:54:04.003406+00:00",
+        "created_by": "admin1",
+        "description": "Inventory item: Basic Mouse",
+        "location": "Office",
+        "name": "Basic Mouse",
+        "name_lower": "basic mouse",
+        "quantity": 41
+    },
+    {
+        "item_id": 648,
+        "created_at": "2026-12-08T03:54:04.003407+00:00",
+        "created_by": "admin1",
+        "description": "Inventory item: Classic Phone",
+        "location": "Warehouse A",
+        "name": "Classic Phone",
+        "name_lower": "classic phone",
+        "quantity": 24
+    },
+    {
+        "item_id": 649,
+        "created_at": "2026-12-08T03:54:04.003408+00:00",
+        "created_by": "admin1",
+        "description": "Inventory item: Modern Tablet",
+        "location": "Office",
+        "name": "Modern Tablet",
+        "name_lower": "modern tablet",
+        "quantity": 83
+    },
+    {
+        "item_id": 650,
+        "created_at": "2026-12-08T03:54:04.003410+00:00",
+        "created_by": "admin1",
+        "description": "Inventory item: Gaming Monitor",
+        "location": "Warehouse B",
+        "name": "Gaming Monitor",
+        "name_lower": "gaming monitor",
+        "quantity": 90
+    },
+    {
+        "item_id": 651,
+        "created_at": "2026-12-08T03:54:04.003411+00:00",
+        "created_by": "admin1",
+        "description": "Inventory item: Universal Webcam",
+        "location": "Warehouse A",
+        "name": "Universal Webcam",
+        "name_lower": "universal webcam",
+        "quantity": 18
+    },
+    {
+        "item_id": 652,
+        "created_at": "2026-12-08T03:54:04.003413+00:00",
+        "created_by": "admin1",
+        "description": "Inventory item: Compact Tripod",
+        "location": "Warehouse A",
+        "name": "Compact Tripod",
+        "name_lower": "compact tripod",
+        "quantity": 75
+    },
+    {
+        "item_id": 653,
+        "created_at": "2026-12-08T03:54:04.003414+00:00",
+        "created_by": "admin1",
+        "description": "Inventory item: Modern Laptop",
+        "location": "Office",
+        "name": "Modern Laptop",
+        "name_lower": "modern laptop",
+        "quantity": 53
+    },
+    {
+        "item_id": 654,
+        "created_at": "2026-12-08T03:54:04.003415+00:00",
+        "created_by": "admin1",
+        "description": "Inventory item: Rechargeable Headphones",
+        "location": "Office",
+        "name": "Rechargeable Headphones",
+        "name_lower": "rechargeable headphones",
+        "quantity": 95
+    },
+    {
+        "item_id": 655,
+        "created_at": "2026-12-08T03:54:04.003417+00:00",
+        "created_by": "admin1",
+        "description": "Inventory item: Lightweight Notebook",
+        "location": "Office",
+        "name": "Lightweight Notebook",
+        "name_lower": "lightweight notebook",
+        "quantity": 41
+    },
+    {
+        "item_id": 656,
+        "created_at": "2026-12-08T03:54:04.003418+00:00",
+        "created_by": "admin1",
+        "description": "Inventory item: Portable Tablet",
+        "location": "Warehouse B",
+        "name": "Portable Tablet",
+        "name_lower": "portable tablet",
+        "quantity": 33
+    },
+    {
+        "item_id": 657,
+        "created_at": "2026-12-08T03:54:04.003419+00:00",
+        "created_by": "admin1",
+        "description": "Inventory item: Rechargeable Backpack",
+        "location": "Warehouse B",
+        "name": "Rechargeable Backpack",
+        "name_lower": "rechargeable backpack",
+        "quantity": 48
+    },
+    {
+        "item_id": 658,
+        "created_at": "2026-12-08T03:54:04.003420+00:00",
+        "created_by": "admin1",
+        "description": "Inventory item: Smart Notebook",
+        "location": "Warehouse B",
+        "name": "Smart Notebook",
+        "name_lower": "smart notebook",
+        "quantity": 5
+    },
+    {
+        "item_id": 659,
+        "created_at": "2026-12-08T03:54:04.003421+00:00",
+        "created_by": "admin1",
+        "description": "Inventory item: Classic Camera",
+        "location": "Warehouse B",
+        "name": "Classic Camera",
+        "name_lower": "classic camera",
+        "quantity": 78
+    },
+    {
+        "item_id": 660,
+        "created_at": "2026-12-08T03:54:04.003423+00:00",
+        "created_by": "admin1",
+        "description": "Inventory item: Standard Chair",
+        "location": "Warehouse A",
+        "name": "Standard Chair",
+        "name_lower": "standard chair",
+        "quantity": 40
+    },
+    {
+        "item_id": 661,
+        "created_at": "2026-12-08T03:54:04.003424+00:00",
+        "created_by": "admin1",
+        "description": "Inventory item: Premium Power Bank",
+        "location": "Office",
+        "name": "Premium Power Bank",
+        "name_lower": "premium power bank",
+        "quantity": 70
+    },
+    {
+        "item_id": 662,
+        "created_at": "2026-12-08T03:54:04.003425+00:00",
+        "created_by": "admin1",
+        "description": "Inventory item: Advanced Keyboard",
+        "location": "Warehouse B",
+        "name": "Advanced Keyboard",
+        "name_lower": "advanced keyboard",
+        "quantity": 68
+    },
+    {
+        "item_id": 663,
+        "created_at": "2026-12-08T03:54:04.003427+00:00",
+        "created_by": "admin1",
+        "description": "Inventory item: Rechargeable Hard Drive",
+        "location": "Warehouse B",
+        "name": "Rechargeable Hard Drive",
+        "name_lower": "rechargeable hard drive",
+        "quantity": 45
+    },
+    {
+        "item_id": 664,
+        "created_at": "2026-12-08T03:54:04.003428+00:00",
+        "created_by": "admin1",
+        "description": "Inventory item: Universal Scanner",
+        "location": "Warehouse B",
+        "name": "Universal Scanner",
+        "name_lower": "universal scanner",
+        "quantity": 77
+    },
+    {
+        "item_id": 665,
+        "created_at": "2026-12-08T03:54:04.003429+00:00",
+        "created_by": "admin1",
+        "description": "Inventory item: Lightweight Flash Drive",
+        "location": "Warehouse B",
+        "name": "Lightweight Flash Drive",
+        "name_lower": "lightweight flash drive",
+        "quantity": 3
+    },
+    {
+        "item_id": 666,
+        "created_at": "2026-12-08T03:54:04.003430+00:00",
+        "created_by": "admin1",
+        "description": "Inventory item: Modern Flash Drive",
+        "location": "Warehouse A",
+        "name": "Modern Flash Drive",
+        "name_lower": "modern flash drive",
+        "quantity": 35
+    },
+    {
+        "item_id": 667,
+        "created_at": "2026-12-08T03:54:04.003432+00:00",
+        "created_by": "admin1",
+        "description": "Inventory item: Modern Headphones",
+        "location": "Office",
+        "name": "Modern Headphones",
+        "name_lower": "modern headphones",
+        "quantity": 66
+    },
+    {
+        "item_id": 668,
+        "created_at": "2026-12-08T03:54:04.003433+00:00",
+        "created_by": "admin1",
+        "description": "Inventory item: Industrial Chair",
+        "location": "Office",
+        "name": "Industrial Chair",
+        "name_lower": "industrial chair",
+        "quantity": 12
+    },
+    {
+        "item_id": 669,
+        "created_at": "2026-12-08T03:54:04.003434+00:00",
+        "created_by": "admin1",
+        "description": "Inventory item: Wireless Flash Drive",
+        "location": "Office",
+        "name": "Wireless Flash Drive",
+        "name_lower": "wireless flash drive",
+        "quantity": 17
+    },
+    {
+        "item_id": 670,
+        "created_at": "2026-12-08T03:54:04.003435+00:00",
+        "created_by": "admin1",
+        "description": "Inventory item: Gaming Projector",
+        "location": "Warehouse B",
+        "name": "Gaming Projector",
+        "name_lower": "gaming projector",
+        "quantity": 50
+    },
+    {
+        "item_id": 671,
+        "created_at": "2026-12-08T03:54:04.003437+00:00",
+        "created_by": "admin1",
+        "description": "Inventory item: Gaming Keyboard",
+        "location": "Warehouse A",
+        "name": "Gaming Keyboard",
+        "name_lower": "gaming keyboard",
+        "quantity": 74
+    },
+    {
+        "item_id": 672,
+        "created_at": "2026-12-08T03:54:04.003438+00:00",
+        "created_by": "admin1",
+        "description": "Inventory item: Compact Speaker",
+        "location": "Warehouse B",
+        "name": "Compact Speaker",
+        "name_lower": "compact speaker",
+        "quantity": 61
+    },
+    {
+        "item_id": 673,
+        "created_at": "2026-12-08T03:54:04.003439+00:00",
+        "created_by": "admin1",
+        "description": "Inventory item: Premium Mouse",
+        "location": "Office",
+        "name": "Premium Mouse",
+        "name_lower": "premium mouse",
+        "quantity": 33
+    },
+    {
+        "item_id": 674,
+        "created_at": "2026-12-08T03:54:04.003441+00:00",
+        "created_by": "admin1",
+        "description": "Inventory item: Mini Calculator",
+        "location": "Warehouse A",
+        "name": "Mini Calculator",
+        "name_lower": "mini calculator",
+        "quantity": 76
+    },
+    {
+        "item_id": 675,
+        "created_at": "2026-12-08T03:54:04.003442+00:00",
+        "created_by": "admin1",
+        "description": "Inventory item: Standard Printer",
+        "location": "Office",
+        "name": "Standard Printer",
+        "name_lower": "standard printer",
+        "quantity": 75
+    },
+    {
+        "item_id": 676,
+        "created_at": "2026-12-08T03:54:04.003443+00:00",
+        "created_by": "admin1",
+        "description": "Inventory item: Advanced Microphone",
+        "location": "Office",
+        "name": "Advanced Microphone",
+        "name_lower": "advanced microphone",
+        "quantity": 99
+    },
+    {
+        "item_id": 677,
+        "created_at": "2026-12-08T03:54:04.003444+00:00",
+        "created_by": "admin1",
+        "description": "Inventory item: Compact Backpack",
+        "location": "Warehouse A",
+        "name": "Compact Backpack",
+        "name_lower": "compact backpack",
+        "quantity": 87
+    },
+    {
+        "item_id": 678,
+        "created_at": "2026-12-08T03:54:04.003446+00:00",
+        "created_by": "admin1",
+        "description": "Inventory item: Digital Power Bank",
+        "location": "Office",
+        "name": "Digital Power Bank",
+        "name_lower": "digital power bank",
+        "quantity": 83
+    },
+    {
+        "item_id": 679,
+        "created_at": "2026-12-08T03:54:04.003447+00:00",
+        "created_by": "admin1",
+        "description": "Inventory item: Rechargeable Tablet",
+        "location": "Office",
+        "name": "Rechargeable Tablet",
+        "name_lower": "rechargeable tablet",
+        "quantity": 25
+    },
+    {
+        "item_id": 680,
+        "created_at": "2026-12-08T03:54:04.003448+00:00",
+        "created_by": "admin1",
+        "description": "Inventory item: Gaming Fan",
+        "location": "Warehouse A",
+        "name": "Gaming Fan",
+        "name_lower": "gaming fan",
+        "quantity": 81
+    },
+    {
+        "item_id": 681,
+        "created_at": "2026-12-08T03:54:04.003449+00:00",
+        "created_by": "admin1",
+        "description": "Inventory item: Advanced Notebook",
+        "location": "Office",
+        "name": "Advanced Notebook",
+        "name_lower": "advanced notebook",
+        "quantity": 62
+    },
+    {
+        "item_id": 682,
+        "created_at": "2026-12-08T03:54:04.003451+00:00",
+        "created_by": "admin1",
+        "description": "Inventory item: Digital Monitor",
+        "location": "Warehouse A",
+        "name": "Digital Monitor",
+        "name_lower": "digital monitor",
+        "quantity": 31
+    },
+    {
+        "item_id": 683,
+        "created_at": "2026-12-08T03:54:04.003452+00:00",
+        "created_by": "admin1",
+        "description": "Inventory item: Mini Mouse",
+        "location": "Warehouse B",
+        "name": "Mini Mouse",
+        "name_lower": "mini mouse",
+        "quantity": 85
+    },
+    {
+        "item_id": 684,
+        "created_at": "2026-12-08T03:54:04.003453+00:00",
+        "created_by": "admin1",
+        "description": "Inventory item: Professional Power Bank",
+        "location": "Office",
+        "name": "Professional Power Bank",
+        "name_lower": "professional power bank",
+        "quantity": 56
+    },
+    {
+        "item_id": 685,
+        "created_at": "2026-12-08T03:54:04.003455+00:00",
+        "created_by": "admin1",
+        "description": "Inventory item: Smart Charger",
+        "location": "Warehouse B",
+        "name": "Smart Charger",
+        "name_lower": "smart charger",
+        "quantity": 68
+    },
+    {
+        "item_id": 686,
+        "created_at": "2026-12-08T03:54:04.003457+00:00",
+        "created_by": "admin1",
+        "description": "Inventory item: Basic Calculator",
+        "location": "Office",
+        "name": "Basic Calculator",
+        "name_lower": "basic calculator",
+        "quantity": 59
+    },
+    {
+        "item_id": 687,
+        "created_at": "2026-12-08T03:54:04.003458+00:00",
+        "created_by": "admin1",
+        "description": "Inventory item: Professional Fan",
+        "location": "Warehouse A",
+        "name": "Professional Fan",
+        "name_lower": "professional fan",
+        "quantity": 76
+    },
+    {
+        "item_id": 688,
+        "created_at": "2026-12-08T03:54:04.003460+00:00",
+        "created_by": "admin1",
+        "description": "Inventory item: Gaming Charger",
+        "location": "Warehouse A",
+        "name": "Gaming Charger",
+        "name_lower": "gaming charger",
+        "quantity": 77
+    },
+    {
+        "item_id": 689,
+        "created_at": "2026-12-08T03:54:04.003461+00:00",
+        "created_by": "admin1",
+        "description": "Inventory item: Digital Charger",
+        "location": "Warehouse B",
+        "name": "Digital Charger",
+        "name_lower": "digital charger",
+        "quantity": 72
+    },
+    {
+        "item_id": 690,
+        "created_at": "2026-12-08T03:54:04.003463+00:00",
+        "created_by": "admin1",
+        "description": "Inventory item: Digital Desk",
+        "location": "Warehouse A",
+        "name": "Digital Desk",
+        "name_lower": "digital desk",
+        "quantity": 31
+    },
+    {
+        "item_id": 691,
+        "created_at": "2026-12-08T03:54:04.003465+00:00",
+        "created_by": "admin1",
+        "description": "Inventory item: Rechargeable Microphone",
+        "location": "Warehouse B",
+        "name": "Rechargeable Microphone",
+        "name_lower": "rechargeable microphone",
+        "quantity": 20
+    },
+    {
+        "item_id": 692,
+        "created_at": "2026-12-08T03:54:04.003466+00:00",
+        "created_by": "admin1",
+        "description": "Inventory item: Wireless Microphone",
+        "location": "Warehouse B",
+        "name": "Wireless Microphone",
+        "name_lower": "wireless microphone",
+        "quantity": 28
+    },
+    {
+        "item_id": 693,
+        "created_at": "2026-12-08T03:54:04.003468+00:00",
+        "created_by": "admin1",
+        "description": "Inventory item: Portable USB Cable",
+        "location": "Warehouse B",
+        "name": "Portable USB Cable",
+        "name_lower": "portable usb cable",
+        "quantity": 51
+    },
+    {
+        "item_id": 694,
+        "created_at": "2026-12-08T03:54:04.003469+00:00",
+        "created_by": "admin1",
+        "description": "Inventory item: Smart Scanner",
+        "location": "Warehouse B",
+        "name": "Smart Scanner",
+        "name_lower": "smart scanner",
+        "quantity": 39
+    },
+    {
+        "item_id": 695,
+        "created_at": "2026-12-08T03:54:04.003471+00:00",
+        "created_by": "admin1",
+        "description": "Inventory item: Heavy Duty Controller",
+        "location": "Warehouse A",
+        "name": "Heavy Duty Controller",
+        "name_lower": "heavy duty controller",
+        "quantity": 79
+    },
+    {
+        "item_id": 696,
+        "created_at": "2026-12-08T03:54:04.003472+00:00",
+        "created_by": "admin1",
+        "description": "Inventory item: Mini Router",
+        "location": "Warehouse B",
+        "name": "Mini Router",
+        "name_lower": "mini router",
+        "quantity": 25
+    },
+    {
+        "item_id": 697,
+        "created_at": "2026-12-08T03:54:04.003474+00:00",
+        "created_by": "admin1",
+        "description": "Inventory item: Heavy Duty Printer",
+        "location": "Warehouse A",
+        "name": "Heavy Duty Printer",
+        "name_lower": "heavy duty printer",
+        "quantity": 26
+    },
+    {
+        "item_id": 698,
+        "created_at": "2026-12-08T03:54:04.003475+00:00",
+        "created_by": "admin1",
+        "description": "Inventory item: Modern Microphone",
+        "location": "Warehouse A",
+        "name": "Modern Microphone",
+        "name_lower": "modern microphone",
+        "quantity": 9
+    },
+    {
+        "item_id": 699,
+        "created_at": "2026-12-08T03:54:04.003476+00:00",
+        "created_by": "admin1",
+        "description": "Inventory item: Portable Keyboard",
+        "location": "Office",
+        "name": "Portable Keyboard",
+        "name_lower": "portable keyboard",
+        "quantity": 32
+    },
+    {
+        "item_id": 700,
+        "created_at": "2026-12-08T03:54:04.003477+00:00",
+        "created_by": "admin1",
+        "description": "Inventory item: Advanced Webcam",
+        "location": "Warehouse B",
+        "name": "Advanced Webcam",
+        "name_lower": "advanced webcam",
+        "quantity": 39
+    },
+    {
+        "item_id": 701,
+        "created_at": "2026-12-08T03:54:04.003479+00:00",
+        "created_by": "admin1",
+        "description": "Inventory item: Universal Camera",
+        "location": "Warehouse A",
+        "name": "Universal Camera",
+        "name_lower": "universal camera",
+        "quantity": 85
+    },
+    {
+        "item_id": 702,
+        "created_at": "2026-12-08T03:54:04.003480+00:00",
+        "created_by": "admin1",
+        "description": "Inventory item: Digital Hard Drive",
+        "location": "Office",
+        "name": "Digital Hard Drive",
+        "name_lower": "digital hard drive",
+        "quantity": 75
+    },
+    {
+        "item_id": 703,
+        "created_at": "2026-12-08T03:54:04.003482+00:00",
+        "created_by": "admin1",
+        "description": "Inventory item: Compact Phone",
+        "location": "Warehouse A",
+        "name": "Compact Phone",
+        "name_lower": "compact phone",
+        "quantity": 85
+    },
+    {
+        "item_id": 704,
+        "created_at": "2026-12-08T03:54:04.003483+00:00",
+        "created_by": "admin1",
+        "description": "Inventory item: Gaming Router",
+        "location": "Office",
+        "name": "Gaming Router",
+        "name_lower": "gaming router",
+        "quantity": 75
+    },
+    {
+        "item_id": 705,
+        "created_at": "2026-12-08T03:54:04.003485+00:00",
+        "created_by": "admin1",
+        "description": "Inventory item: Advanced Printer",
+        "location": "Office",
+        "name": "Advanced Printer",
+        "name_lower": "advanced printer",
+        "quantity": 96
+    },
+    {
+        "item_id": 706,
+        "created_at": "2026-12-08T03:54:04.003486+00:00",
+        "created_by": "admin1",
+        "description": "Inventory item: Modern Phone",
+        "location": "Office",
+        "name": "Modern Phone",
+        "name_lower": "modern phone",
+        "quantity": 73
+    },
+    {
+        "item_id": 707,
+        "created_at": "2026-12-08T03:54:04.003487+00:00",
+        "created_by": "admin1",
+        "description": "Inventory item: Portable Power Bank",
+        "location": "Office",
+        "name": "Portable Power Bank",
+        "name_lower": "portable power bank",
+        "quantity": 72
+    },
+    {
+        "item_id": 708,
+        "created_at": "2026-12-08T03:54:04.003488+00:00",
+        "created_by": "admin1",
+        "description": "Inventory item: Compact Webcam",
+        "location": "Warehouse A",
+        "name": "Compact Webcam",
+        "name_lower": "compact webcam",
+        "quantity": 56
+    },
+    {
+        "item_id": 709,
+        "created_at": "2026-12-08T03:54:04.003490+00:00",
+        "created_by": "admin1",
+        "description": "Inventory item: Basic Backpack",
+        "location": "Warehouse B",
+        "name": "Basic Backpack",
+        "name_lower": "basic backpack",
+        "quantity": 74
+    },
+    {
+        "item_id": 710,
+        "created_at": "2026-12-08T03:54:04.003491+00:00",
+        "created_by": "admin1",
+        "description": "Inventory item: Industrial Speaker",
+        "location": "Warehouse A",
+        "name": "Industrial Speaker",
+        "name_lower": "industrial speaker",
+        "quantity": 81
+    },
+    {
+        "item_id": 711,
+        "created_at": "2026-12-08T03:54:04.003492+00:00",
+        "created_by": "admin1",
+        "description": "Inventory item: Wireless Calculator",
+        "location": "Warehouse B",
+        "name": "Wireless Calculator",
+        "name_lower": "wireless calculator",
+        "quantity": 55
+    },
+    {
+        "item_id": 712,
+        "created_at": "2026-12-08T03:54:04.003493+00:00",
+        "created_by": "admin1",
+        "description": "Inventory item: Advanced USB Cable",
+        "location": "Warehouse B",
+        "name": "Advanced USB Cable",
+        "name_lower": "advanced usb cable",
+        "quantity": 79
+    },
+    {
+        "item_id": 713,
+        "created_at": "2026-12-08T03:54:04.003495+00:00",
+        "created_by": "admin1",
+        "description": "Inventory item: Compact Camera",
+        "location": "Warehouse A",
+        "name": "Compact Camera",
+        "name_lower": "compact camera",
+        "quantity": 100
+    },
+    {
+        "item_id": 714,
+        "created_at": "2026-12-08T03:54:04.003496+00:00",
+        "created_by": "admin1",
+        "description": "Inventory item: Compact Notebook",
+        "location": "Warehouse A",
+        "name": "Compact Notebook",
+        "name_lower": "compact notebook",
+        "quantity": 39
+    },
+    {
+        "item_id": 715,
+        "created_at": "2026-12-08T03:54:04.003497+00:00",
+        "created_by": "admin1",
+        "description": "Inventory item: Basic Projector",
+        "location": "Warehouse A",
+        "name": "Basic Projector",
+        "name_lower": "basic projector",
+        "quantity": 89
+    },
+    {
+        "item_id": 716,
+        "created_at": "2026-12-08T03:54:04.003498+00:00",
+        "created_by": "admin1",
+        "description": "Inventory item: Lightweight Power Bank",
+        "location": "Office",
+        "name": "Lightweight Power Bank",
+        "name_lower": "lightweight power bank",
+        "quantity": 41
+    },
+    {
+        "item_id": 717,
+        "created_at": "2026-12-08T03:54:04.003500+00:00",
+        "created_by": "admin1",
+        "description": "Inventory item: Wireless Controller",
+        "location": "Warehouse B",
+        "name": "Wireless Controller",
+        "name_lower": "wireless controller",
+        "quantity": 8
+    },
+    {
+        "item_id": 718,
+        "created_at": "2026-12-08T03:54:04.003501+00:00",
+        "created_by": "admin1",
+        "description": "Inventory item: Classic Lamp",
+        "location": "Warehouse A",
+        "name": "Classic Lamp",
+        "name_lower": "classic lamp",
+        "quantity": 59
+    },
+    {
+        "item_id": 719,
+        "created_at": "2026-12-08T03:54:04.003502+00:00",
+        "created_by": "admin1",
+        "description": "Inventory item: Rechargeable Monitor",
+        "location": "Office",
+        "name": "Rechargeable Monitor",
+        "name_lower": "rechargeable monitor",
+        "quantity": 74
+    },
+    {
+        "item_id": 720,
+        "created_at": "2026-12-08T03:54:04.003503+00:00",
+        "created_by": "admin1",
+        "description": "Inventory item: Universal Printer",
+        "location": "Warehouse A",
+        "name": "Universal Printer",
+        "name_lower": "universal printer",
+        "quantity": 44
+    },
+    {
+        "item_id": 721,
+        "created_at": "2026-12-08T03:54:04.003504+00:00",
+        "created_by": "admin1",
+        "description": "Inventory item: Wireless Webcam",
+        "location": "Warehouse A",
+        "name": "Wireless Webcam",
+        "name_lower": "wireless webcam",
+        "quantity": 19
+    },
+    {
+        "item_id": 722,
+        "created_at": "2026-12-08T03:54:04.003506+00:00",
+        "created_by": "admin1",
+        "description": "Inventory item: Rechargeable Controller",
+        "location": "Warehouse A",
+        "name": "Rechargeable Controller",
+        "name_lower": "rechargeable controller",
+        "quantity": 58
+    },
+    {
+        "item_id": 723,
+        "created_at": "2026-12-08T03:54:04.003507+00:00",
+        "created_by": "admin1",
+        "description": "Inventory item: Compact Projector",
+        "location": "Office",
+        "name": "Compact Projector",
+        "name_lower": "compact projector",
+        "quantity": 2
+    },
+    {
+        "item_id": 724,
+        "created_at": "2026-12-08T03:54:04.003508+00:00",
+        "created_by": "admin1",
+        "description": "Inventory item: Modern Mouse",
+        "location": "Warehouse A",
+        "name": "Modern Mouse",
+        "name_lower": "modern mouse",
+        "quantity": 1
+    },
+    {
+        "item_id": 725,
+        "created_at": "2026-12-08T03:54:04.003509+00:00",
+        "created_by": "admin1",
+        "description": "Inventory item: Compact Lamp",
+        "location": "Warehouse B",
+        "name": "Compact Lamp",
+        "name_lower": "compact lamp",
+        "quantity": 26
+    },
+    {
+        "item_id": 726,
+        "created_at": "2026-12-08T03:54:04.003511+00:00",
+        "created_by": "admin1",
+        "description": "Inventory item: Industrial Monitor",
+        "location": "Warehouse B",
+        "name": "Industrial Monitor",
+        "name_lower": "industrial monitor",
+        "quantity": 83
+    },
+    {
+        "item_id": 727,
+        "created_at": "2026-12-08T03:54:04.003512+00:00",
+        "created_by": "admin1",
+        "description": "Inventory item: Industrial Camera",
+        "location": "Warehouse B",
+        "name": "Industrial Camera",
+        "name_lower": "industrial camera",
+        "quantity": 57
+    },
+    {
+        "item_id": 728,
+        "created_at": "2026-12-08T03:54:04.003513+00:00",
+        "created_by": "admin1",
+        "description": "Inventory item: Professional Router",
+        "location": "Warehouse B",
+        "name": "Professional Router",
+        "name_lower": "professional router",
+        "quantity": 42
+    },
+    {
+        "item_id": 729,
+        "created_at": "2026-12-08T03:54:04.003514+00:00",
+        "created_by": "admin1",
+        "description": "Inventory item: Mini Flash Drive",
+        "location": "Office",
+        "name": "Mini Flash Drive",
+        "name_lower": "mini flash drive",
+        "quantity": 76
+    },
+    {
+        "item_id": 730,
+        "created_at": "2026-12-08T03:54:04.003515+00:00",
+        "created_by": "admin1",
+        "description": "Inventory item: Digital Speaker",
+        "location": "Office",
+        "name": "Digital Speaker",
+        "name_lower": "digital speaker",
+        "quantity": 35
+    },
+    {
+        "item_id": 731,
+        "created_at": "2026-12-08T03:54:04.003517+00:00",
+        "created_by": "admin1",
+        "description": "Inventory item: Lightweight Backpack",
+        "location": "Warehouse A",
+        "name": "Lightweight Backpack",
+        "name_lower": "lightweight backpack",
+        "quantity": 45
+    },
+    {
+        "item_id": 732,
+        "created_at": "2026-12-08T03:54:04.003518+00:00",
+        "created_by": "admin1",
+        "description": "Inventory item: Standard Projector",
+        "location": "Warehouse A",
+        "name": "Standard Projector",
+        "name_lower": "standard projector",
+        "quantity": 47
+    },
+    {
+        "item_id": 733,
+        "created_at": "2026-12-08T03:54:04.003519+00:00",
+        "created_by": "admin1",
+        "description": "Inventory item: Advanced Power Bank",
+        "location": "Warehouse B",
+        "name": "Advanced Power Bank",
+        "name_lower": "advanced power bank",
+        "quantity": 64
+    },
+    {
+        "item_id": 734,
+        "created_at": "2026-12-08T03:54:04.003520+00:00",
+        "created_by": "admin1",
+        "description": "Inventory item: Portable Hard Drive",
+        "location": "Office",
+        "name": "Portable Hard Drive",
+        "name_lower": "portable hard drive",
+        "quantity": 1
+    },
+    {
+        "item_id": 735,
+        "created_at": "2026-12-08T03:54:04.003522+00:00",
+        "created_by": "admin1",
+        "description": "Inventory item: Portable Desk",
+        "location": "Warehouse A",
+        "name": "Portable Desk",
+        "name_lower": "portable desk",
+        "quantity": 38
+    },
+    {
+        "item_id": 736,
+        "created_at": "2026-12-08T03:54:04.003523+00:00",
+        "created_by": "admin1",
+        "description": "Inventory item: Compact Microphone",
+        "location": "Warehouse A",
+        "name": "Compact Microphone",
+        "name_lower": "compact microphone",
+        "quantity": 5
+    },
+    {
+        "item_id": 737,
+        "created_at": "2026-12-08T03:54:04.003524+00:00",
+        "created_by": "admin1",
+        "description": "Inventory item: Professional Chair",
+        "location": "Warehouse B",
+        "name": "Professional Chair",
+        "name_lower": "professional chair",
+        "quantity": 27
+    },
+    {
+        "item_id": 738,
+        "created_at": "2026-12-08T03:54:04.003525+00:00",
+        "created_by": "admin1",
+        "description": "Inventory item: Standard Flash Drive",
+        "location": "Warehouse A",
+        "name": "Standard Flash Drive",
+        "name_lower": "standard flash drive",
+        "quantity": 12
+    },
+    {
+        "item_id": 739,
+        "created_at": "2026-12-08T03:54:04.003527+00:00",
+        "created_by": "admin1",
+        "description": "Inventory item: Rechargeable Projector",
+        "location": "Office",
+        "name": "Rechargeable Projector",
+        "name_lower": "rechargeable projector",
+        "quantity": 79
+    },
+    {
+        "item_id": 740,
+        "created_at": "2026-12-08T03:54:04.003528+00:00",
+        "created_by": "admin1",
+        "description": "Inventory item: Advanced Speaker",
+        "location": "Warehouse A",
+        "name": "Advanced Speaker",
+        "name_lower": "advanced speaker",
+        "quantity": 2
+    },
+    {
+        "item_id": 741,
+        "created_at": "2026-12-08T03:54:04.003529+00:00",
+        "created_by": "admin1",
+        "description": "Inventory item: Premium Tripod",
+        "location": "Warehouse A",
+        "name": "Premium Tripod",
+        "name_lower": "premium tripod",
+        "quantity": 69
+    },
+    {
+        "item_id": 742,
+        "created_at": "2026-12-08T03:54:04.003531+00:00",
+        "created_by": "admin1",
+        "description": "Inventory item: Universal Microphone",
+        "location": "Warehouse B",
+        "name": "Universal Microphone",
+        "name_lower": "universal microphone",
+        "quantity": 31
+    },
+    {
+        "item_id": 743,
+        "created_at": "2026-12-08T03:54:04.003532+00:00",
+        "created_by": "admin1",
+        "description": "Inventory item: Ergonomic Headphones",
+        "location": "Warehouse B",
+        "name": "Ergonomic Headphones",
+        "name_lower": "ergonomic headphones",
+        "quantity": 80
+    },
+    {
+        "item_id": 744,
+        "created_at": "2026-12-08T03:54:04.003533+00:00",
+        "created_by": "admin1",
+        "description": "Inventory item: Advanced Phone",
+        "location": "Office",
+        "name": "Advanced Phone",
+        "name_lower": "advanced phone",
+        "quantity": 14
+    },
+    {
+        "item_id": 745,
+        "created_at": "2026-12-08T03:54:04.003534+00:00",
+        "created_by": "admin1",
+        "description": "Inventory item: Ergonomic Calculator",
+        "location": "Warehouse B",
+        "name": "Ergonomic Calculator",
+        "name_lower": "ergonomic calculator",
+        "quantity": 11
+    },
+    {
+        "item_id": 746,
+        "created_at": "2026-12-08T03:54:04.003535+00:00",
+        "created_by": "admin1",
+        "description": "Inventory item: Professional Calculator",
+        "location": "Warehouse B",
+        "name": "Professional Calculator",
+        "name_lower": "professional calculator",
+        "quantity": 75
+    },
+    {
+        "item_id": 747,
+        "created_at": "2026-12-08T03:54:04.003537+00:00",
+        "created_by": "admin1",
+        "description": "Inventory item: Industrial Calculator",
+        "location": "Office",
+        "name": "Industrial Calculator",
+        "name_lower": "industrial calculator",
+        "quantity": 52
+    },
+    {
+        "item_id": 748,
+        "created_at": "2026-12-08T03:54:04.003538+00:00",
+        "created_by": "admin1",
+        "description": "Inventory item: Ergonomic Controller",
+        "location": "Warehouse B",
+        "name": "Ergonomic Controller",
+        "name_lower": "ergonomic controller",
+        "quantity": 65
+    },
+    {
+        "item_id": 749,
+        "created_at": "2026-12-08T03:54:04.003539+00:00",
+        "created_by": "admin1",
+        "description": "Inventory item: Lightweight Phone",
+        "location": "Warehouse A",
+        "name": "Lightweight Phone",
+        "name_lower": "lightweight phone",
+        "quantity": 37
+    },
+    {
+        "item_id": 750,
+        "created_at": "2026-12-08T03:54:04.003541+00:00",
+        "created_by": "admin1",
+        "description": "Inventory item: Rechargeable Printer",
+        "location": "Office",
+        "name": "Rechargeable Printer",
+        "name_lower": "rechargeable printer",
+        "quantity": 33
+    },
+    {
+        "item_id": 751,
+        "created_at": "2026-12-08T03:54:04.003542+00:00",
+        "created_by": "admin1",
+        "description": "Inventory item: Classic Headphones",
+        "location": "Warehouse B",
+        "name": "Classic Headphones",
+        "name_lower": "classic headphones",
+        "quantity": 78
+    },
+    {
+        "item_id": 752,
+        "created_at": "2026-12-08T03:54:04.003543+00:00",
+        "created_by": "admin1",
+        "description": "Inventory item: Mini Fan",
+        "location": "Office",
+        "name": "Mini Fan",
+        "name_lower": "mini fan",
+        "quantity": 58
+    },
+    {
+        "item_id": 753,
+        "created_at": "2026-12-08T03:54:04.003544+00:00",
+        "created_by": "admin1",
+        "description": "Inventory item: Basic Chair",
+        "location": "Office",
+        "name": "Basic Chair",
+        "name_lower": "basic chair",
+        "quantity": 9
+    },
+    {
+        "item_id": 754,
+        "created_at": "2026-12-08T03:54:04.003546+00:00",
+        "created_by": "admin1",
+        "description": "Inventory item: Modern Lamp",
+        "location": "Warehouse A",
+        "name": "Modern Lamp",
+        "name_lower": "modern lamp",
+        "quantity": 98
+    },
+    {
+        "item_id": 755,
+        "created_at": "2026-12-08T03:54:04.003547+00:00",
+        "created_by": "admin1",
+        "description": "Inventory item: Smart Keyboard",
+        "location": "Warehouse A",
+        "name": "Smart Keyboard",
+        "name_lower": "smart keyboard",
+        "quantity": 72
+    },
+    {
+        "item_id": 756,
+        "created_at": "2026-12-08T03:54:04.003548+00:00",
+        "created_by": "admin1",
+        "description": "Inventory item: Gaming Notebook",
+        "location": "Warehouse B",
+        "name": "Gaming Notebook",
+        "name_lower": "gaming notebook",
+        "quantity": 93
+    },
+    {
+        "item_id": 757,
+        "created_at": "2026-12-08T03:54:04.003549+00:00",
+        "created_by": "admin1",
+        "description": "Inventory item: Universal Power Bank",
+        "location": "Office",
+        "name": "Universal Power Bank",
+        "name_lower": "universal power bank",
+        "quantity": 26
+    },
+    {
+        "item_id": 758,
+        "created_at": "2026-12-08T03:54:04.003551+00:00",
+        "created_by": "admin1",
+        "description": "Inventory item: Rechargeable Scanner",
+        "location": "Office",
+        "name": "Rechargeable Scanner",
+        "name_lower": "rechargeable scanner",
+        "quantity": 25
+    },
+    {
+        "item_id": 759,
+        "created_at": "2026-12-08T03:54:04.003552+00:00",
+        "created_by": "admin1",
+        "description": "Inventory item: Compact Tablet",
+        "location": "Office",
+        "name": "Compact Tablet",
+        "name_lower": "compact tablet",
+        "quantity": 91
+    },
+    {
+        "item_id": 760,
+        "created_at": "2026-12-08T03:54:04.003553+00:00",
+        "created_by": "admin1",
+        "description": "Inventory item: Advanced Controller",
+        "location": "Office",
+        "name": "Advanced Controller",
+        "name_lower": "advanced controller",
+        "quantity": 97
+    },
+    {
+        "item_id": 761,
+        "created_at": "2026-12-08T03:54:04.003554+00:00",
+        "created_by": "admin1",
+        "description": "Inventory item: Modern Fan",
+        "location": "Warehouse A",
+        "name": "Modern Fan",
+        "name_lower": "modern fan",
+        "quantity": 33
+    },
+    {
+        "item_id": 762,
+        "created_at": "2026-12-08T03:54:04.003555+00:00",
+        "created_by": "admin1",
+        "description": "Inventory item: Smart Chair",
+        "location": "Warehouse B",
+        "name": "Smart Chair",
+        "name_lower": "smart chair",
+        "quantity": 25
+    },
+    {
+        "item_id": 763,
+        "created_at": "2026-12-08T03:54:04.003557+00:00",
+        "created_by": "admin1",
+        "description": "Inventory item: Classic Fan",
+        "location": "Warehouse B",
+        "name": "Classic Fan",
+        "name_lower": "classic fan",
+        "quantity": 90
+    },
+    {
+        "item_id": 764,
+        "created_at": "2026-12-08T03:54:04.003558+00:00",
+        "created_by": "admin1",
+        "description": "Inventory item: Universal Notebook",
+        "location": "Warehouse B",
+        "name": "Universal Notebook",
+        "name_lower": "universal notebook",
+        "quantity": 80
+    },
+    {
+        "item_id": 765,
+        "created_at": "2026-12-08T03:54:04.003559+00:00",
+        "created_by": "admin1",
+        "description": "Inventory item: Mini Chair",
+        "location": "Warehouse B",
+        "name": "Mini Chair",
+        "name_lower": "mini chair",
+        "quantity": 66
+    },
+    {
+        "item_id": 766,
+        "created_at": "2026-12-08T03:54:04.003560+00:00",
+        "created_by": "admin1",
+        "description": "Inventory item: Portable Camera",
+        "location": "Warehouse A",
+        "name": "Portable Camera",
+        "name_lower": "portable camera",
+        "quantity": 29
+    },
+    {
+        "item_id": 767,
+        "created_at": "2026-12-08T03:54:04.003562+00:00",
+        "created_by": "admin1",
+        "description": "Inventory item: Lightweight Monitor",
+        "location": "Office",
+        "name": "Lightweight Monitor",
+        "name_lower": "lightweight monitor",
+        "quantity": 39
+    },
+    {
+        "item_id": 768,
+        "created_at": "2026-12-08T03:54:04.003563+00:00",
+        "created_by": "admin1",
+        "description": "Inventory item: Standard Camera",
+        "location": "Office",
+        "name": "Standard Camera",
+        "name_lower": "standard camera",
+        "quantity": 18
+    },
+    {
+        "item_id": 769,
+        "created_at": "2026-12-08T03:54:04.003564+00:00",
+        "created_by": "admin1",
+        "description": "Inventory item: Modern Camera",
+        "location": "Warehouse A",
+        "name": "Modern Camera",
+        "name_lower": "modern camera",
+        "quantity": 51
+    },
+    {
+        "item_id": 770,
+        "created_at": "2026-12-08T03:54:04.003566+00:00",
+        "created_by": "admin1",
+        "description": "Inventory item: Universal Tripod",
+        "location": "Warehouse A",
+        "name": "Universal Tripod",
+        "name_lower": "universal tripod",
+        "quantity": 40
+    },
+    {
+        "item_id": 771,
+        "created_at": "2026-12-08T03:54:04.003567+00:00",
+        "created_by": "admin1",
+        "description": "Inventory item: Gaming Speaker",
+        "location": "Warehouse A",
+        "name": "Gaming Speaker",
+        "name_lower": "gaming speaker",
+        "quantity": 53
+    },
+    {
+        "item_id": 772,
+        "created_at": "2026-12-08T03:54:04.003569+00:00",
+        "created_by": "admin1",
+        "description": "Inventory item: Wireless Scanner",
+        "location": "Office",
+        "name": "Wireless Scanner",
+        "name_lower": "wireless scanner",
+        "quantity": 9
+    },
+    {
+        "item_id": 773,
+        "created_at": "2026-12-08T03:54:04.003570+00:00",
+        "created_by": "admin1",
+        "description": "Inventory item: Smart Microphone",
+        "location": "Office",
+        "name": "Smart Microphone",
+        "name_lower": "smart microphone",
+        "quantity": 76
+    },
+    {
+        "item_id": 774,
+        "created_at": "2026-12-08T03:54:04.003571+00:00",
+        "created_by": "admin1",
+        "description": "Inventory item: Premium Calculator",
+        "location": "Office",
+        "name": "Premium Calculator",
+        "name_lower": "premium calculator",
+        "quantity": 96
+    },
+    {
+        "item_id": 775,
+        "created_at": "2026-12-08T03:54:04.003573+00:00",
+        "created_by": "admin1",
+        "description": "Inventory item: Lightweight Keyboard",
+        "location": "Warehouse B",
+        "name": "Lightweight Keyboard",
+        "name_lower": "lightweight keyboard",
+        "quantity": 1
+    },
+    {
+        "item_id": 776,
+        "created_at": "2026-12-08T03:54:04.003574+00:00",
+        "created_by": "admin1",
+        "description": "Inventory item: Industrial Projector",
+        "location": "Office",
+        "name": "Industrial Projector",
+        "name_lower": "industrial projector",
+        "quantity": 24
+    },
+    {
+        "item_id": 777,
+        "created_at": "2026-12-08T03:54:04.003575+00:00",
+        "created_by": "admin1",
+        "description": "Inventory item: Classic Microphone",
+        "location": "Warehouse A",
+        "name": "Classic Microphone",
+        "name_lower": "classic microphone",
+        "quantity": 68
+    },
+    {
+        "item_id": 778,
+        "created_at": "2026-12-08T03:54:04.003577+00:00",
+        "created_by": "admin1",
+        "description": "Inventory item: Modern Printer",
+        "location": "Warehouse B",
+        "name": "Modern Printer",
+        "name_lower": "modern printer",
+        "quantity": 72
+    },
+    {
+        "item_id": 779,
+        "created_at": "2026-12-08T03:54:04.003578+00:00",
+        "created_by": "admin1",
+        "description": "Inventory item: Smart Power Bank",
+        "location": "Office",
+        "name": "Smart Power Bank",
+        "name_lower": "smart power bank",
+        "quantity": 97
+    },
+    {
+        "item_id": 780,
+        "created_at": "2026-12-08T03:54:04.003579+00:00",
+        "created_by": "admin1",
+        "description": "Inventory item: Industrial Fan",
+        "location": "Warehouse A",
+        "name": "Industrial Fan",
+        "name_lower": "industrial fan",
+        "quantity": 65
+    },
+    {
+        "item_id": 781,
+        "created_at": "2026-12-08T03:54:04.003581+00:00",
+        "created_by": "admin1",
+        "description": "Inventory item: Modern Keyboard",
+        "location": "Warehouse B",
+        "name": "Modern Keyboard",
+        "name_lower": "modern keyboard",
+        "quantity": 55
+    },
+    {
+        "item_id": 782,
+        "created_at": "2026-12-08T03:54:04.003582+00:00",
+        "created_by": "admin1",
+        "description": "Inventory item: Wireless Headphones",
+        "location": "Warehouse A",
+        "name": "Wireless Headphones",
+        "name_lower": "wireless headphones",
+        "quantity": 77
+    },
+    {
+        "item_id": 783,
+        "created_at": "2026-12-08T03:54:04.003583+00:00",
+        "created_by": "admin1",
+        "description": "Inventory item: Heavy Duty Power Bank",
+        "location": "Office",
+        "name": "Heavy Duty Power Bank",
+        "name_lower": "heavy duty power bank",
+        "quantity": 70
+    },
+    {
+        "item_id": 784,
+        "created_at": "2026-12-08T03:54:04.003584+00:00",
+        "created_by": "admin1",
+        "description": "Inventory item: Wireless Phone",
+        "location": "Warehouse B",
+        "name": "Wireless Phone",
+        "name_lower": "wireless phone",
+        "quantity": 92
+    },
+    {
+        "item_id": 785,
+        "created_at": "2026-12-08T03:54:04.003586+00:00",
+        "created_by": "admin1",
+        "description": "Inventory item: Mini Microphone",
+        "location": "Office",
+        "name": "Mini Microphone",
+        "name_lower": "mini microphone",
+        "quantity": 79
+    },
+    {
+        "item_id": 786,
+        "created_at": "2026-12-08T03:54:04.003587+00:00",
+        "created_by": "admin1",
+        "description": "Inventory item: Premium Hard Drive",
+        "location": "Warehouse B",
+        "name": "Premium Hard Drive",
+        "name_lower": "premium hard drive",
+        "quantity": 54
+    },
+    {
+        "item_id": 787,
+        "created_at": "2026-12-08T03:54:04.003588+00:00",
+        "created_by": "admin1",
+        "description": "Inventory item: Digital Fan",
+        "location": "Warehouse A",
+        "name": "Digital Fan",
+        "name_lower": "digital fan",
+        "quantity": 59
+    },
+    {
+        "item_id": 788,
+        "created_at": "2026-12-08T03:54:04.003589+00:00",
+        "created_by": "admin1",
+        "description": "Inventory item: Smart Calculator",
+        "location": "Warehouse A",
+        "name": "Smart Calculator",
+        "name_lower": "smart calculator",
+        "quantity": 66
+    },
+    {
+        "item_id": 789,
+        "created_at": "2026-12-08T03:54:04.003591+00:00",
+        "created_by": "admin1",
+        "description": "Inventory item: Basic Microphone",
+        "location": "Office",
+        "name": "Basic Microphone",
+        "name_lower": "basic microphone",
+        "quantity": 71
+    },
+    {
+        "item_id": 790,
+        "created_at": "2026-12-08T03:54:04.003592+00:00",
+        "created_by": "admin1",
+        "description": "Inventory item: Standard Controller",
+        "location": "Office",
+        "name": "Standard Controller",
+        "name_lower": "standard controller",
+        "quantity": 45
+    },
+    {
+        "item_id": 791,
+        "created_at": "2026-12-08T03:54:04.003593+00:00",
+        "created_by": "admin1",
+        "description": "Inventory item: Premium Fan",
+        "location": "Warehouse B",
+        "name": "Premium Fan",
+        "name_lower": "premium fan",
+        "quantity": 60
+    },
+    {
+        "item_id": 792,
+        "created_at": "2026-12-08T03:54:04.003594+00:00",
+        "created_by": "admin1",
+        "description": "Inventory item: Lightweight Speaker",
+        "location": "Office",
+        "name": "Lightweight Speaker",
+        "name_lower": "lightweight speaker",
+        "quantity": 68
+    },
+    {
+        "item_id": 793,
+        "created_at": "2026-12-08T03:54:04.003596+00:00",
+        "created_by": "admin1",
+        "description": "Inventory item: Heavy Duty Laptop",
+        "location": "Office",
+        "name": "Heavy Duty Laptop",
+        "name_lower": "heavy duty laptop",
+        "quantity": 100
+    },
+    {
+        "item_id": 794,
+        "created_at": "2026-12-08T03:54:04.003597+00:00",
+        "created_by": "admin1",
+        "description": "Inventory item: Premium Adapter",
+        "location": "Warehouse A",
+        "name": "Premium Adapter",
+        "name_lower": "premium adapter",
+        "quantity": 23
+    },
+    {
+        "item_id": 795,
+        "created_at": "2026-12-08T03:54:04.003598+00:00",
+        "created_by": "admin1",
+        "description": "Inventory item: Classic USB Cable",
+        "location": "Warehouse A",
+        "name": "Classic USB Cable",
+        "name_lower": "classic usb cable",
+        "quantity": 73
+    },
+    {
+        "item_id": 796,
+        "created_at": "2026-12-08T03:54:04.003599+00:00",
+        "created_by": "admin1",
+        "description": "Inventory item: Mini Webcam",
+        "location": "Warehouse A",
+        "name": "Mini Webcam",
+        "name_lower": "mini webcam",
+        "quantity": 3
+    },
+    {
+        "item_id": 797,
+        "created_at": "2026-12-08T03:54:04.003601+00:00",
+        "created_by": "admin1",
+        "description": "Inventory item: Portable Flash Drive",
+        "location": "Office",
+        "name": "Portable Flash Drive",
+        "name_lower": "portable flash drive",
+        "quantity": 55
+    },
+    {
+        "item_id": 798,
+        "created_at": "2026-12-08T03:54:04.003602+00:00",
+        "created_by": "admin1",
+        "description": "Inventory item: Compact Router",
+        "location": "Warehouse A",
+        "name": "Compact Router",
+        "name_lower": "compact router",
+        "quantity": 39
+    },
+    {
+        "item_id": 799,
+        "created_at": "2026-12-08T03:54:04.003603+00:00",
+        "created_by": "admin1",
+        "description": "Inventory item: Modern Webcam",
+        "location": "Warehouse B",
+        "name": "Modern Webcam",
+        "name_lower": "modern webcam",
+        "quantity": 2
+    },
+    {
+        "item_id": 800,
+        "created_at": "2026-12-08T03:54:04.003604+00:00",
+        "created_by": "admin1",
+        "description": "Inventory item: Premium Tablet",
+        "location": "Warehouse B",
+        "name": "Premium Tablet",
+        "name_lower": "premium tablet",
+        "quantity": 64
+    },
+    {
+        "item_id": 801,
+        "created_at": "2026-12-08T03:54:04.003606+00:00",
+        "created_by": "admin1",
+        "description": "Inventory item: Heavy Duty Scanner",
+        "location": "Warehouse A",
+        "name": "Heavy Duty Scanner",
+        "name_lower": "heavy duty scanner",
+        "quantity": 90
+    },
+    {
+        "item_id": 802,
+        "created_at": "2026-12-08T03:54:04.003607+00:00",
+        "created_by": "admin1",
+        "description": "Inventory item: Mini Hard Drive",
+        "location": "Warehouse A",
+        "name": "Mini Hard Drive",
+        "name_lower": "mini hard drive",
+        "quantity": 23
+    },
+    {
+        "item_id": 803,
+        "created_at": "2026-12-08T03:54:04.003608+00:00",
+        "created_by": "admin1",
+        "description": "Inventory item: Wireless Backpack",
+        "location": "Warehouse B",
+        "name": "Wireless Backpack",
+        "name_lower": "wireless backpack",
+        "quantity": 95
+    },
+    {
+        "item_id": 804,
+        "created_at": "2026-12-08T03:54:04.003609+00:00",
+        "created_by": "admin1",
+        "description": "Inventory item: Standard Tripod",
+        "location": "Warehouse B",
+        "name": "Standard Tripod",
+        "name_lower": "standard tripod",
+        "quantity": 97
+    },
+    {
+        "item_id": 805,
+        "created_at": "2026-12-08T03:54:04.003610+00:00",
+        "created_by": "admin1",
+        "description": "Inventory item: Professional Tripod",
+        "location": "Warehouse B",
+        "name": "Professional Tripod",
+        "name_lower": "professional tripod",
+        "quantity": 56
+    },
+    {
+        "item_id": 806,
+        "created_at": "2026-12-08T03:54:04.003612+00:00",
+        "created_by": "admin1",
+        "description": "Inventory item: Basic Adapter",
+        "location": "Warehouse A",
+        "name": "Basic Adapter",
+        "name_lower": "basic adapter",
+        "quantity": 83
+    },
+    {
+        "item_id": 807,
+        "created_at": "2026-12-08T03:54:04.003613+00:00",
+        "created_by": "admin1",
+        "description": "Inventory item: Heavy Duty Notebook",
+        "location": "Office",
+        "name": "Heavy Duty Notebook",
+        "name_lower": "heavy duty notebook",
+        "quantity": 85
+    },
+    {
+        "item_id": 808,
+        "created_at": "2026-12-08T03:54:04.003614+00:00",
+        "created_by": "admin1",
+        "description": "Inventory item: Premium Headphones",
+        "location": "Office",
+        "name": "Premium Headphones",
+        "name_lower": "premium headphones",
+        "quantity": 50
+    },
+    {
+        "item_id": 809,
+        "created_at": "2026-12-08T03:54:04.003618+00:00",
+        "created_by": "admin1",
+        "description": "Inventory item: Heavy Duty USB Cable",
+        "location": "Office",
+        "name": "Heavy Duty USB Cable",
+        "name_lower": "heavy duty usb cable",
+        "quantity": 20
+    },
+    {
+        "item_id": 810,
+        "created_at": "2026-12-08T03:54:04.003619+00:00",
+        "created_by": "admin1",
+        "description": "Inventory item: Heavy Duty Keyboard",
+        "location": "Office",
+        "name": "Heavy Duty Keyboard",
+        "name_lower": "heavy duty keyboard",
+        "quantity": 19
+    },
+    {
+        "item_id": 811,
+        "created_at": "2026-12-08T03:54:04.003621+00:00",
+        "created_by": "admin1",
+        "description": "Inventory item: Standard Desk",
+        "location": "Warehouse A",
+        "name": "Standard Desk",
+        "name_lower": "standard desk",
+        "quantity": 65
+    },
+    {
+        "item_id": 812,
+        "created_at": "2026-12-08T03:54:04.003622+00:00",
+        "created_by": "admin1",
+        "description": "Inventory item: Gaming Chair",
+        "location": "Office",
+        "name": "Gaming Chair",
+        "name_lower": "gaming chair",
+        "quantity": 85
+    },
+    {
+        "item_id": 813,
+        "created_at": "2026-12-08T03:54:04.003764+00:00",
+        "created_by": "admin1",
+        "description": "Inventory item: Gaming Headphones",
+        "location": "Warehouse B",
+        "name": "Gaming Headphones",
+        "name_lower": "gaming headphones",
+        "quantity": 82
+    },
+    {
+        "item_id": 814,
+        "created_at": "2026-12-08T03:54:04.003793+00:00",
+        "created_by": "admin1",
+        "description": "Inventory item: Rechargeable Mouse",
+        "location": "Office",
+        "name": "Rechargeable Mouse",
+        "name_lower": "rechargeable mouse",
+        "quantity": 96
+    },
+    {
+        "item_id": 815,
+        "created_at": "2026-12-08T03:54:04.003801+00:00",
+        "created_by": "admin1",
+        "description": "Inventory item: Premium USB Cable",
+        "location": "Office",
+        "name": "Premium USB Cable",
+        "name_lower": "premium usb cable",
+        "quantity": 44
+    },
+    {
+        "item_id": 816,
+        "created_at": "2026-12-08T03:54:04.003804+00:00",
+        "created_by": "admin1",
+        "description": "Inventory item: Portable Speaker",
+        "location": "Warehouse A",
+        "name": "Portable Speaker",
+        "name_lower": "portable speaker",
+        "quantity": 44
+    },
+    {
+        "item_id": 817,
+        "created_at": "2026-12-08T03:54:04.003805+00:00",
+        "created_by": "admin1",
+        "description": "Inventory item: Universal Backpack",
+        "location": "Office",
+        "name": "Universal Backpack",
+        "name_lower": "universal backpack",
+        "quantity": 86
+    },
+    {
+        "item_id": 818,
+        "created_at": "2026-12-08T03:54:04.003807+00:00",
+        "created_by": "admin1",
+        "description": "Inventory item: Basic Charger",
+        "location": "Office",
+        "name": "Basic Charger",
+        "name_lower": "basic charger",
+        "quantity": 99
+    },
+    {
+        "item_id": 819,
+        "created_at": "2026-12-08T03:54:04.003808+00:00",
+        "created_by": "admin1",
+        "description": "Inventory item: Standard Headphones",
+        "location": "Office",
+        "name": "Standard Headphones",
+        "name_lower": "standard headphones",
+        "quantity": 70
+    },
+    {
+        "item_id": 820,
+        "created_at": "2026-12-08T03:54:04.003810+00:00",
+        "created_by": "admin1",
+        "description": "Inventory item: Gaming Lamp",
+        "location": "Warehouse A",
+        "name": "Gaming Lamp",
+        "name_lower": "gaming lamp",
+        "quantity": 42
+    },
+    {
+        "item_id": 821,
+        "created_at": "2026-12-08T03:54:04.003811+00:00",
+        "created_by": "admin1",
+        "description": "Inventory item: Basic Tripod",
+        "location": "Warehouse A",
+        "name": "Basic Tripod",
+        "name_lower": "basic tripod",
+        "quantity": 46
+    },
+    {
+        "item_id": 822,
+        "created_at": "2026-12-08T03:54:04.003812+00:00",
+        "created_by": "admin1",
+        "description": "Inventory item: Basic Flash Drive",
+        "location": "Office",
+        "name": "Basic Flash Drive",
+        "name_lower": "basic flash drive",
+        "quantity": 17
+    },
+    {
+        "item_id": 823,
+        "created_at": "2026-12-08T03:54:04.003814+00:00",
+        "created_by": "admin1",
+        "description": "Inventory item: Premium Chair",
+        "location": "Office",
+        "name": "Premium Chair",
+        "name_lower": "premium chair",
+        "quantity": 4
+    },
+    {
+        "item_id": 824,
+        "created_at": "2026-12-08T03:54:04.003815+00:00",
+        "created_by": "admin1",
+        "description": "Inventory item: Industrial Flash Drive",
+        "location": "Office",
+        "name": "Industrial Flash Drive",
+        "name_lower": "industrial flash drive",
+        "quantity": 79
+    },
+    {
+        "item_id": 825,
+        "created_at": "2026-12-08T03:54:04.003817+00:00",
+        "created_by": "admin1",
+        "description": "Inventory item: Classic Mouse",
+        "location": "Warehouse B",
+        "name": "Classic Mouse",
+        "name_lower": "classic mouse",
+        "quantity": 76
+    },
+    {
+        "item_id": 826,
+        "created_at": "2026-12-08T03:54:04.003818+00:00",
+        "created_by": "admin1",
+        "description": "Inventory item: Ergonomic Camera",
+        "location": "Warehouse A",
+        "name": "Ergonomic Camera",
+        "name_lower": "ergonomic camera",
+        "quantity": 40
+    },
+    {
+        "item_id": 827,
+        "created_at": "2026-12-08T03:54:04.003820+00:00",
+        "created_by": "admin1",
+        "description": "Inventory item: Mini Laptop",
+        "location": "Warehouse A",
+        "name": "Mini Laptop",
+        "name_lower": "mini laptop",
+        "quantity": 78
+    },
+    {
+        "item_id": 828,
+        "created_at": "2026-12-08T03:54:04.003821+00:00",
+        "created_by": "admin1",
+        "description": "Inventory item: Wireless USB Cable",
+        "location": "Warehouse B",
+        "name": "Wireless USB Cable",
+        "name_lower": "wireless usb cable",
+        "quantity": 24
+    },
+    {
+        "item_id": 829,
+        "created_at": "2026-12-08T03:54:04.003822+00:00",
+        "created_by": "admin1",
+        "description": "Inventory item: Standard Tablet",
+        "location": "Office",
+        "name": "Standard Tablet",
+        "name_lower": "standard tablet",
+        "quantity": 81
+    },
+    {
+        "item_id": 830,
+        "created_at": "2026-12-08T03:54:04.003824+00:00",
+        "created_by": "admin1",
+        "description": "Inventory item: Universal Speaker",
+        "location": "Warehouse A",
+        "name": "Universal Speaker",
+        "name_lower": "universal speaker",
+        "quantity": 17
+    },
+    {
+        "item_id": 831,
+        "created_at": "2026-12-08T03:54:04.003825+00:00",
+        "created_by": "admin1",
+        "description": "Inventory item: Modern USB Cable",
+        "location": "Warehouse A",
+        "name": "Modern USB Cable",
+        "name_lower": "modern usb cable",
+        "quantity": 22
+    },
+    {
+        "item_id": 832,
+        "created_at": "2026-12-08T03:54:04.003826+00:00",
+        "created_by": "admin1",
+        "description": "Inventory item: Modern Adapter",
+        "location": "Office",
+        "name": "Modern Adapter",
+        "name_lower": "modern adapter",
+        "quantity": 7
+    },
+    {
+        "item_id": 833,
+        "created_at": "2026-12-08T03:54:04.003828+00:00",
+        "created_by": "admin1",
+        "description": "Inventory item: Classic Power Bank",
+        "location": "Warehouse A",
+        "name": "Classic Power Bank",
+        "name_lower": "classic power bank",
+        "quantity": 56
+    },
+    {
+        "item_id": 834,
+        "created_at": "2026-12-08T03:54:04.003829+00:00",
+        "created_by": "admin1",
+        "description": "Inventory item: Professional Flash Drive",
+        "location": "Warehouse B",
+        "name": "Professional Flash Drive",
+        "name_lower": "professional flash drive",
+        "quantity": 80
+    },
+    {
+        "item_id": 835,
+        "created_at": "2026-12-08T03:54:04.003833+00:00",
+        "created_by": "admin1",
+        "description": "Inventory item: Standard Fan",
+        "location": "Warehouse A",
+        "name": "Standard Fan",
+        "name_lower": "standard fan",
+        "quantity": 20
+    },
+    {
+        "item_id": 836,
+        "created_at": "2026-12-08T03:54:04.003835+00:00",
+        "created_by": "admin1",
+        "description": "Inventory item: Rechargeable Desk",
+        "location": "Warehouse A",
+        "name": "Rechargeable Desk",
+        "name_lower": "rechargeable desk",
+        "quantity": 17
+    },
+    {
+        "item_id": 837,
+        "created_at": "2026-12-08T03:54:04.003836+00:00",
+        "created_by": "admin1",
+        "description": "Inventory item: Smart USB Cable",
+        "location": "Warehouse A",
+        "name": "Smart USB Cable",
+        "name_lower": "smart usb cable",
+        "quantity": 67
+    },
+    {
+        "item_id": 838,
+        "created_at": "2026-12-08T03:54:04.003837+00:00",
+        "created_by": "admin1",
+        "description": "Inventory item: Ergonomic Charger",
+        "location": "Warehouse B",
+        "name": "Ergonomic Charger",
+        "name_lower": "ergonomic charger",
+        "quantity": 20
+    },
+    {
+        "item_id": 839,
+        "created_at": "2026-12-08T03:54:04.003839+00:00",
+        "created_by": "admin1",
+        "description": "Inventory item: Rechargeable Speaker",
+        "location": "Office",
+        "name": "Rechargeable Speaker",
+        "name_lower": "rechargeable speaker",
+        "quantity": 34
+    },
+    {
+        "item_id": 840,
+        "created_at": "2026-12-08T03:54:04.003840+00:00",
+        "created_by": "admin1",
+        "description": "Inventory item: Ergonomic Printer",
+        "location": "Office",
+        "name": "Ergonomic Printer",
+        "name_lower": "ergonomic printer",
+        "quantity": 9
+    },
+    {
+        "item_id": 841,
+        "created_at": "2026-12-08T03:54:04.003841+00:00",
+        "created_by": "admin1",
+        "description": "Inventory item: Professional Projector",
+        "location": "Warehouse B",
+        "name": "Professional Projector",
+        "name_lower": "professional projector",
+        "quantity": 38
+    },
+    {
+        "item_id": 842,
+        "created_at": "2026-12-08T03:54:04.003843+00:00",
+        "created_by": "admin1",
+        "description": "Inventory item: Heavy Duty Chair",
+        "location": "Warehouse A",
+        "name": "Heavy Duty Chair",
+        "name_lower": "heavy duty chair",
+        "quantity": 23
+    },
+    {
+        "item_id": 843,
+        "created_at": "2026-12-08T03:54:04.003844+00:00",
+        "created_by": "admin1",
+        "description": "Inventory item: Digital Headphones",
+        "location": "Warehouse A",
+        "name": "Digital Headphones",
+        "name_lower": "digital headphones",
+        "quantity": 33
+    },
+    {
+        "item_id": 844,
+        "created_at": "2026-12-08T03:54:04.003845+00:00",
+        "created_by": "admin1",
+        "description": "Inventory item: Standard Router",
+        "location": "Warehouse A",
+        "name": "Standard Router",
+        "name_lower": "standard router",
+        "quantity": 4
+    },
+    {
+        "item_id": 845,
+        "created_at": "2026-12-08T03:54:04.003847+00:00",
+        "created_by": "admin1",
+        "description": "Inventory item: Portable Fan",
+        "location": "Warehouse A",
+        "name": "Portable Fan",
+        "name_lower": "portable fan",
+        "quantity": 77
+    },
+    {
+        "item_id": 846,
+        "created_at": "2026-12-08T03:54:04.003848+00:00",
+        "created_by": "admin1",
+        "description": "Inventory item: Basic Scanner",
+        "location": "Office",
+        "name": "Basic Scanner",
+        "name_lower": "basic scanner",
+        "quantity": 12
+    },
+    {
+        "item_id": 847,
+        "created_at": "2026-12-08T03:54:04.003849+00:00",
+        "created_by": "admin1",
+        "description": "Inventory item: Ergonomic Backpack",
+        "location": "Warehouse B",
+        "name": "Ergonomic Backpack",
+        "name_lower": "ergonomic backpack",
+        "quantity": 94
+    },
+    {
+        "item_id": 848,
+        "created_at": "2026-12-08T03:54:04.003851+00:00",
+        "created_by": "admin1",
+        "description": "Inventory item: Premium Projector",
+        "location": "Warehouse B",
+        "name": "Premium Projector",
+        "name_lower": "premium projector",
+        "quantity": 50
+    },
+    {
+        "item_id": 849,
+        "created_at": "2026-12-08T03:54:04.003852+00:00",
+        "created_by": "admin1",
+        "description": "Inventory item: Compact Mouse",
+        "location": "Warehouse A",
+        "name": "Compact Mouse",
+        "name_lower": "compact mouse",
+        "quantity": 3
+    },
+    {
+        "item_id": 850,
+        "created_at": "2026-12-08T03:54:04.003853+00:00",
+        "created_by": "admin1",
+        "description": "Inventory item: Premium Speaker",
+        "location": "Office",
+        "name": "Premium Speaker",
+        "name_lower": "premium speaker",
+        "quantity": 97
+    },
+    {
+        "item_id": 851,
+        "created_at": "2026-12-08T03:54:04.003855+00:00",
+        "created_by": "admin1",
+        "description": "Inventory item: Professional Scanner",
+        "location": "Warehouse A",
+        "name": "Professional Scanner",
+        "name_lower": "professional scanner",
+        "quantity": 66
+    },
+    {
+        "item_id": 852,
+        "created_at": "2026-12-08T03:54:04.003856+00:00",
+        "created_by": "admin1",
+        "description": "Inventory item: Industrial Mouse",
+        "location": "Warehouse A",
+        "name": "Industrial Mouse",
+        "name_lower": "industrial mouse",
+        "quantity": 93
+    },
+    {
+        "item_id": 853,
+        "created_at": "2026-12-08T03:54:04.003857+00:00",
+        "created_by": "admin1",
+        "description": "Inventory item: Rechargeable Flash Drive",
+        "location": "Office",
+        "name": "Rechargeable Flash Drive",
+        "name_lower": "rechargeable flash drive",
+        "quantity": 74
+    },
+    {
+        "item_id": 854,
+        "created_at": "2026-12-08T03:54:04.003859+00:00",
+        "created_by": "admin1",
+        "description": "Inventory item: Ergonomic Phone",
+        "location": "Office",
+        "name": "Ergonomic Phone",
+        "name_lower": "ergonomic phone",
+        "quantity": 36
+    },
+    {
+        "item_id": 855,
+        "created_at": "2026-12-08T03:54:04.003860+00:00",
+        "created_by": "admin1",
+        "description": "Inventory item: Modern Router",
+        "location": "Office",
+        "name": "Modern Router",
+        "name_lower": "modern router",
+        "quantity": 41
+    },
+    {
+        "item_id": 856,
+        "created_at": "2026-12-08T03:54:04.003864+00:00",
+        "created_by": "admin1",
+        "description": "Inventory item: Lightweight Headphones",
+        "location": "Warehouse A",
+        "name": "Lightweight Headphones",
+        "name_lower": "lightweight headphones",
+        "quantity": 38
+    },
+    {
+        "item_id": 857,
+        "created_at": "2026-12-08T03:54:04.003865+00:00",
+        "created_by": "admin1",
+        "description": "Inventory item: Ergonomic Projector",
+        "location": "Office",
+        "name": "Ergonomic Projector",
+        "name_lower": "ergonomic projector",
+        "quantity": 50
+    },
+    {
+        "item_id": 858,
+        "created_at": "2026-12-08T03:54:04.003867+00:00",
+        "created_by": "admin1",
+        "description": "Inventory item: Gaming Scanner",
+        "location": "Office",
+        "name": "Gaming Scanner",
+        "name_lower": "gaming scanner",
+        "quantity": 99
+    },
+    {
+        "item_id": 859,
+        "created_at": "2026-12-08T03:54:04.003868+00:00",
+        "created_by": "admin1",
+        "description": "Inventory item: Wireless Keyboard",
+        "location": "Warehouse A",
+        "name": "Wireless Keyboard",
+        "name_lower": "wireless keyboard",
+        "quantity": 36
+    },
+    {
+        "item_id": 860,
+        "created_at": "2026-12-08T03:54:04.003870+00:00",
+        "created_by": "admin1",
+        "description": "Inventory item: Premium Microphone",
+        "location": "Warehouse B",
+        "name": "Premium Microphone",
+        "name_lower": "premium microphone",
+        "quantity": 88
+    },
+    {
+        "item_id": 861,
+        "created_at": "2026-12-08T03:54:04.003872+00:00",
+        "created_by": "admin1",
+        "description": "Inventory item: Wireless Speaker",
+        "location": "Warehouse B",
+        "name": "Wireless Speaker",
+        "name_lower": "wireless speaker",
+        "quantity": 22
+    },
+    {
+        "item_id": 862,
+        "created_at": "2026-12-08T03:54:04.003874+00:00",
+        "created_by": "admin1",
+        "description": "Inventory item: Digital Backpack",
+        "location": "Warehouse A",
+        "name": "Digital Backpack",
+        "name_lower": "digital backpack",
+        "quantity": 10
+    },
+    {
+        "item_id": 863,
+        "created_at": "2026-12-08T03:54:04.003875+00:00",
+        "created_by": "admin1",
+        "description": "Inventory item: Lightweight Laptop",
+        "location": "Warehouse B",
+        "name": "Lightweight Laptop",
+        "name_lower": "lightweight laptop",
+        "quantity": 2
+    },
+    {
+        "item_id": 864,
+        "created_at": "2026-12-08T03:54:04.003876+00:00",
+        "created_by": "admin1",
+        "description": "Inventory item: Universal Projector",
+        "location": "Warehouse B",
+        "name": "Universal Projector",
+        "name_lower": "universal projector",
+        "quantity": 88
+    },
+    {
+        "item_id": 865,
+        "created_at": "2026-12-08T03:54:04.003878+00:00",
+        "created_by": "admin1",
+        "description": "Inventory item: Lightweight Camera",
+        "location": "Warehouse B",
+        "name": "Lightweight Camera",
+        "name_lower": "lightweight camera",
+        "quantity": 80
+    },
+    {
+        "item_id": 866,
+        "created_at": "2026-12-08T03:54:04.003879+00:00",
+        "created_by": "admin1",
+        "description": "Inventory item: Industrial Router",
+        "location": "Warehouse A",
+        "name": "Industrial Router",
+        "name_lower": "industrial router",
+        "quantity": 79
+    },
+    {
+        "item_id": 867,
+        "created_at": "2026-12-08T03:54:04.003880+00:00",
+        "created_by": "admin1",
+        "description": "Inventory item: Mini Backpack",
+        "location": "Warehouse A",
+        "name": "Mini Backpack",
+        "name_lower": "mini backpack",
+        "quantity": 84
+    },
+    {
+        "item_id": 868,
+        "created_at": "2026-12-08T03:54:04.003882+00:00",
+        "created_by": "admin1",
+        "description": "Inventory item: Basic Monitor",
+        "location": "Office",
+        "name": "Basic Monitor",
+        "name_lower": "basic monitor",
+        "quantity": 52
+    },
+    {
+        "item_id": 869,
+        "created_at": "2026-12-08T03:54:04.003883+00:00",
+        "created_by": "admin1",
+        "description": "Inventory item: Rechargeable Lamp",
+        "location": "Warehouse A",
+        "name": "Rechargeable Lamp",
+        "name_lower": "rechargeable lamp",
+        "quantity": 35
+    },
+    {
+        "item_id": 870,
+        "created_at": "2026-12-08T03:54:04.003884+00:00",
+        "created_by": "admin1",
+        "description": "Inventory item: Premium Desk",
+        "location": "Warehouse A",
+        "name": "Premium Desk",
+        "name_lower": "premium desk",
+        "quantity": 25
+    },
+    {
+        "item_id": 871,
+        "created_at": "2026-12-08T03:54:04.003886+00:00",
+        "created_by": "admin1",
+        "description": "Inventory item: Compact Adapter",
+        "location": "Warehouse B",
+        "name": "Compact Adapter",
+        "name_lower": "compact adapter",
+        "quantity": 35
+    },
+    {
+        "item_id": 872,
+        "created_at": "2026-12-08T03:54:04.003887+00:00",
+        "created_by": "admin1",
+        "description": "Inventory item: Gaming Laptop",
+        "location": "Warehouse A",
+        "name": "Gaming Laptop",
+        "name_lower": "gaming laptop",
+        "quantity": 14
+    },
+    {
+        "item_id": 873,
+        "created_at": "2026-12-08T03:54:04.003888+00:00",
+        "created_by": "admin1",
+        "description": "Inventory item: Portable Printer",
+        "location": "Warehouse B",
+        "name": "Portable Printer",
+        "name_lower": "portable printer",
+        "quantity": 61
+    },
+    {
+        "item_id": 874,
+        "created_at": "2026-12-08T03:54:04.003890+00:00",
+        "created_by": "admin1",
+        "description": "Inventory item: Digital Scanner",
+        "location": "Office",
+        "name": "Digital Scanner",
+        "name_lower": "digital scanner",
+        "quantity": 58
+    },
+    {
+        "item_id": 875,
+        "created_at": "2026-12-08T03:54:04.003891+00:00",
+        "created_by": "admin1",
+        "description": "Inventory item: Industrial Laptop",
+        "location": "Warehouse B",
+        "name": "Industrial Laptop",
+        "name_lower": "industrial laptop",
+        "quantity": 46
+    },
+    {
+        "item_id": 876,
+        "created_at": "2026-12-08T03:54:04.003893+00:00",
+        "created_by": "admin1",
+        "description": "Inventory item: Basic Laptop",
+        "location": "Warehouse B",
+        "name": "Basic Laptop",
+        "name_lower": "basic laptop",
+        "quantity": 44
+    },
+    {
+        "item_id": 877,
+        "created_at": "2026-12-08T03:54:04.003894+00:00",
+        "created_by": "admin1",
+        "description": "Inventory item: Wireless Projector",
+        "location": "Warehouse A",
+        "name": "Wireless Projector",
+        "name_lower": "wireless projector",
+        "quantity": 86
+    },
+    {
+        "item_id": 878,
+        "created_at": "2026-12-08T03:54:04.003895+00:00",
+        "created_by": "admin1",
+        "description": "Inventory item: Compact Hard Drive",
+        "location": "Warehouse B",
+        "name": "Compact Hard Drive",
+        "name_lower": "compact hard drive",
+        "quantity": 16
+    },
+    {
+        "item_id": 879,
+        "created_at": "2026-12-08T03:54:04.003897+00:00",
+        "created_by": "admin1",
+        "description": "Inventory item: Basic Router",
+        "location": "Warehouse A",
+        "name": "Basic Router",
+        "name_lower": "basic router",
+        "quantity": 38
+    },
+    {
+        "item_id": 880,
+        "created_at": "2026-12-08T03:54:04.003898+00:00",
+        "created_by": "admin1",
+        "description": "Inventory item: Industrial Notebook",
+        "location": "Warehouse B",
+        "name": "Industrial Notebook",
+        "name_lower": "industrial notebook",
+        "quantity": 42
+    },
+    {
+        "item_id": 881,
+        "created_at": "2026-12-08T03:54:04.003899+00:00",
+        "created_by": "admin1",
+        "description": "Inventory item: Ergonomic Tablet",
+        "location": "Warehouse B",
+        "name": "Ergonomic Tablet",
+        "name_lower": "ergonomic tablet",
+        "quantity": 75
+    },
+    {
+        "item_id": 882,
+        "created_at": "2026-12-08T03:54:04.003901+00:00",
+        "created_by": "admin1",
+        "description": "Inventory item: Gaming Mouse",
+        "location": "Office",
+        "name": "Gaming Mouse",
+        "name_lower": "gaming mouse",
+        "quantity": 32
+    },
+    {
+        "item_id": 883,
+        "created_at": "2026-12-08T03:54:04.003902+00:00",
+        "created_by": "admin1",
+        "description": "Inventory item: Compact Charger",
+        "location": "Warehouse B",
+        "name": "Compact Charger",
+        "name_lower": "compact charger",
+        "quantity": 23
+    },
+    {
+        "item_id": 884,
+        "created_at": "2026-12-08T03:54:04.003903+00:00",
+        "created_by": "admin1",
+        "description": "Inventory item: Premium Laptop",
+        "location": "Office",
+        "name": "Premium Laptop",
+        "name_lower": "premium laptop",
+        "quantity": 57
+    },
+    {
+        "item_id": 885,
+        "created_at": "2026-12-08T03:54:04.003905+00:00",
+        "created_by": "admin1",
+        "description": "Inventory item: Standard Backpack",
+        "location": "Warehouse B",
+        "name": "Standard Backpack",
+        "name_lower": "standard backpack",
+        "quantity": 49
+    },
+    {
+        "item_id": 886,
+        "created_at": "2026-12-08T03:54:04.003906+00:00",
+        "created_by": "admin1",
+        "description": "Inventory item: Universal Lamp",
+        "location": "Warehouse A",
+        "name": "Universal Lamp",
+        "name_lower": "universal lamp",
+        "quantity": 10
+    },
+    {
+        "item_id": 887,
+        "created_at": "2026-12-08T03:54:04.003908+00:00",
+        "created_by": "admin1",
+        "description": "Inventory item: Portable Projector",
+        "location": "Warehouse B",
+        "name": "Portable Projector",
+        "name_lower": "portable projector",
+        "quantity": 82
+    },
+    {
+        "item_id": 888,
+        "created_at": "2026-12-08T03:54:04.003909+00:00",
+        "created_by": "admin1",
+        "description": "Inventory item: Rechargeable USB Cable",
+        "location": "Warehouse A",
+        "name": "Rechargeable USB Cable",
+        "name_lower": "rechargeable usb cable",
+        "quantity": 19
+    },
+    {
+        "item_id": 889,
+        "created_at": "2026-12-08T03:54:04.003910+00:00",
+        "created_by": "admin1",
+        "description": "Inventory item: Ergonomic USB Cable",
+        "location": "Warehouse B",
+        "name": "Ergonomic USB Cable",
+        "name_lower": "ergonomic usb cable",
+        "quantity": 73
+    },
+    {
+        "item_id": 890,
+        "created_at": "2026-12-08T03:54:04.003911+00:00",
+        "created_by": "admin1",
+        "description": "Inventory item: Classic Webcam",
+        "location": "Warehouse A",
+        "name": "Classic Webcam",
+        "name_lower": "classic webcam",
+        "quantity": 25
+    },
+    {
+        "item_id": 891,
+        "created_at": "2026-12-08T03:54:04.003913+00:00",
+        "created_by": "admin1",
+        "description": "Inventory item: Modern Speaker",
+        "location": "Office",
+        "name": "Modern Speaker",
+        "name_lower": "modern speaker",
+        "quantity": 6
+    },
+    {
+        "item_id": 892,
+        "created_at": "2026-12-08T03:54:04.003914+00:00",
+        "created_by": "admin1",
+        "description": "Inventory item: Wireless Lamp",
+        "location": "Office",
+        "name": "Wireless Lamp",
+        "name_lower": "wireless lamp",
+        "quantity": 33
+    },
+    {
+        "item_id": 893,
+        "created_at": "2026-12-08T03:54:04.003915+00:00",
+        "created_by": "admin1",
+        "description": "Inventory item: Digital Tablet",
+        "location": "Warehouse A",
+        "name": "Digital Tablet",
+        "name_lower": "digital tablet",
+        "quantity": 16
+    },
+    {
+        "item_id": 894,
+        "created_at": "2026-12-08T03:54:04.003917+00:00",
+        "created_by": "admin1",
+        "description": "Inventory item: Wireless Desk",
+        "location": "Office",
+        "name": "Wireless Desk",
+        "name_lower": "wireless desk",
+        "quantity": 44
+    },
+    {
+        "item_id": 895,
+        "created_at": "2026-12-08T03:54:04.003918+00:00",
+        "created_by": "admin1",
+        "description": "Inventory item: Rechargeable Calculator",
+        "location": "Office",
+        "name": "Rechargeable Calculator",
+        "name_lower": "rechargeable calculator",
+        "quantity": 17
+    },
+    {
+        "item_id": 896,
+        "created_at": "2026-12-08T03:54:04.003919+00:00",
+        "created_by": "admin1",
+        "description": "Inventory item: Industrial Hard Drive",
+        "location": "Warehouse A",
+        "name": "Industrial Hard Drive",
+        "name_lower": "industrial hard drive",
+        "quantity": 37
+    },
+    {
+        "item_id": 897,
+        "created_at": "2026-12-08T03:54:04.003920+00:00",
+        "created_by": "admin1",
+        "description": "Inventory item: Basic Notebook",
+        "location": "Warehouse A",
+        "name": "Basic Notebook",
+        "name_lower": "basic notebook",
+        "quantity": 2
+    },
+    {
+        "item_id": 898,
+        "created_at": "2026-12-08T03:54:04.003922+00:00",
+        "created_by": "admin1",
+        "description": "Inventory item: Heavy Duty Calculator",
+        "location": "Warehouse B",
+        "name": "Heavy Duty Calculator",
+        "name_lower": "heavy duty calculator",
+        "quantity": 42
+    },
+    {
+        "item_id": 899,
+        "created_at": "2026-12-08T03:54:04.003923+00:00",
+        "created_by": "admin1",
+        "description": "Inventory item: Digital Phone",
+        "location": "Warehouse B",
+        "name": "Digital Phone",
+        "name_lower": "digital phone",
+        "quantity": 7
+    },
+    {
+        "item_id": 900,
+        "created_at": "2026-12-08T03:54:04.003925+00:00",
+        "created_by": "admin1",
+        "description": "Inventory item: Advanced Adapter",
+        "location": "Warehouse A",
+        "name": "Advanced Adapter",
+        "name_lower": "advanced adapter",
+        "quantity": 4
+    },
+    {
+        "item_id": 901,
+        "created_at": "2026-12-08T03:54:04.003926+00:00",
+        "created_by": "admin1",
+        "description": "Inventory item: Industrial Controller",
+        "location": "Warehouse B",
+        "name": "Industrial Controller",
+        "name_lower": "industrial controller",
+        "quantity": 14
+    },
+    {
+        "item_id": 902,
+        "created_at": "2026-12-08T03:54:04.003927+00:00",
+        "created_by": "admin1",
+        "description": "Inventory item: Gaming Power Bank",
+        "location": "Warehouse A",
+        "name": "Gaming Power Bank",
+        "name_lower": "gaming power bank",
+        "quantity": 40
+    },
+    {
+        "item_id": 903,
+        "created_at": "2026-12-08T03:54:04.003928+00:00",
+        "created_by": "admin1",
+        "description": "Inventory item: Gaming Hard Drive",
+        "location": "Warehouse A",
+        "name": "Gaming Hard Drive",
+        "name_lower": "gaming hard drive",
+        "quantity": 77
+    },
+    {
+        "item_id": 904,
+        "created_at": "2026-12-08T03:54:04.003931+00:00",
+        "created_by": "admin1",
+        "description": "Inventory item: Smart Adapter",
+        "location": "Warehouse B",
+        "name": "Smart Adapter",
+        "name_lower": "smart adapter",
+        "quantity": 72
+    },
+    {
+        "item_id": 905,
+        "created_at": "2026-12-08T03:54:04.003932+00:00",
+        "created_by": "admin1",
+        "description": "Inventory item: Modern Backpack",
+        "location": "Warehouse B",
+        "name": "Modern Backpack",
+        "name_lower": "modern backpack",
+        "quantity": 51
+    },
+    {
+        "item_id": 906,
+        "created_at": "2026-12-08T03:54:04.003934+00:00",
+        "created_by": "admin1",
+        "description": "Inventory item: Standard Adapter",
+        "location": "Warehouse B",
+        "name": "Standard Adapter",
+        "name_lower": "standard adapter",
+        "quantity": 74
+    },
+    {
+        "item_id": 907,
+        "created_at": "2026-12-08T03:54:04.003935+00:00",
+        "created_by": "admin1",
+        "description": "Inventory item: Smart Camera",
+        "location": "Warehouse A",
+        "name": "Smart Camera",
+        "name_lower": "smart camera",
+        "quantity": 65
+    },
+    {
+        "item_id": 908,
+        "created_at": "2026-12-08T03:54:04.003936+00:00",
+        "created_by": "admin1",
+        "description": "Inventory item: Digital Adapter",
+        "location": "Warehouse A",
+        "name": "Digital Adapter",
+        "name_lower": "digital adapter",
+        "quantity": 95
+    },
+    {
+        "item_id": 909,
+        "created_at": "2026-12-08T03:54:04.003937+00:00",
+        "created_by": "admin1",
+        "description": "Inventory item: Portable Microphone",
+        "location": "Warehouse A",
+        "name": "Portable Microphone",
+        "name_lower": "portable microphone",
+        "quantity": 82
+    },
+    {
+        "item_id": 910,
+        "created_at": "2026-12-08T03:54:04.003939+00:00",
+        "created_by": "admin1",
+        "description": "Inventory item: Ergonomic Hard Drive",
+        "location": "Office",
+        "name": "Ergonomic Hard Drive",
+        "name_lower": "ergonomic hard drive",
+        "quantity": 65
+    },
+    {
+        "item_id": 911,
+        "created_at": "2026-12-08T03:54:04.003940+00:00",
+        "created_by": "admin1",
+        "description": "Inventory item: Smart Printer",
+        "location": "Office",
+        "name": "Smart Printer",
+        "name_lower": "smart printer",
+        "quantity": 35
+    },
+    {
+        "item_id": 912,
+        "created_at": "2026-12-08T03:54:04.003941+00:00",
+        "created_by": "admin1",
+        "description": "Inventory item: Basic Webcam",
+        "location": "Warehouse A",
+        "name": "Basic Webcam",
+        "name_lower": "basic webcam",
+        "quantity": 22
+    },
+    {
+        "item_id": 913,
+        "created_at": "2026-12-08T03:54:04.003943+00:00",
+        "created_by": "admin1",
+        "description": "Inventory item: Classic Hard Drive",
+        "location": "Warehouse A",
+        "name": "Classic Hard Drive",
+        "name_lower": "classic hard drive",
+        "quantity": 1
+    },
+    {
+        "item_id": 914,
+        "created_at": "2026-12-08T03:54:04.003944+00:00",
+        "created_by": "admin1",
+        "description": "Inventory item: Digital Printer",
+        "location": "Office",
+        "name": "Digital Printer",
+        "name_lower": "digital printer",
+        "quantity": 27
+    },
+    {
+        "item_id": 915,
+        "created_at": "2026-12-08T03:54:04.003945+00:00",
+        "created_by": "admin1",
+        "description": "Inventory item: Ergonomic Tripod",
+        "location": "Warehouse A",
+        "name": "Ergonomic Tripod",
+        "name_lower": "ergonomic tripod",
+        "quantity": 32
+    },
+    {
+        "item_id": 916,
+        "created_at": "2026-12-08T03:54:04.003947+00:00",
+        "created_by": "admin1",
+        "description": "Inventory item: Heavy Duty Router",
+        "location": "Warehouse A",
+        "name": "Heavy Duty Router",
+        "name_lower": "heavy duty router",
+        "quantity": 14
+    },
+    {
+        "item_id": 917,
+        "created_at": "2026-12-08T03:54:04.003948+00:00",
+        "created_by": "admin1",
+        "description": "Inventory item: Digital Lamp",
+        "location": "Office",
+        "name": "Digital Lamp",
+        "name_lower": "digital lamp",
+        "quantity": 89
+    },
+    {
+        "item_id": 918,
+        "created_at": "2026-12-08T03:54:04.003949+00:00",
+        "created_by": "admin1",
+        "description": "Inventory item: Universal Mouse",
+        "location": "Office",
+        "name": "Universal Mouse",
+        "name_lower": "universal mouse",
+        "quantity": 49
+    },
+    {
+        "item_id": 919,
+        "created_at": "2026-12-08T03:54:04.003951+00:00",
+        "created_by": "admin1",
+        "description": "Inventory item: Classic Tripod",
+        "location": "Office",
+        "name": "Classic Tripod",
+        "name_lower": "classic tripod",
+        "quantity": 84
+    },
+    {
+        "item_id": 920,
+        "created_at": "2026-12-08T03:54:04.003952+00:00",
+        "created_by": "admin1",
+        "description": "Inventory item: Heavy Duty Lamp",
+        "location": "Warehouse B",
+        "name": "Heavy Duty Lamp",
+        "name_lower": "heavy duty lamp",
+        "quantity": 84
+    },
+    {
+        "item_id": 921,
+        "created_at": "2026-12-08T03:54:04.003953+00:00",
+        "created_by": "admin1",
+        "description": "Inventory item: Compact Scanner",
+        "location": "Warehouse B",
+        "name": "Compact Scanner",
+        "name_lower": "compact scanner",
+        "quantity": 11
+    },
+    {
+        "item_id": 922,
+        "created_at": "2026-12-08T03:54:04.003954+00:00",
+        "created_by": "admin1",
+        "description": "Inventory item: Standard Power Bank",
+        "location": "Office",
+        "name": "Standard Power Bank",
+        "name_lower": "standard power bank",
+        "quantity": 32
+    },
+    {
+        "item_id": 923,
+        "created_at": "2026-12-08T03:54:04.003956+00:00",
+        "created_by": "admin1",
+        "description": "Inventory item: Smart Controller",
+        "location": "Office",
+        "name": "Smart Controller",
+        "name_lower": "smart controller",
+        "quantity": 89
+    },
+    {
+        "item_id": 924,
+        "created_at": "2026-12-08T03:54:04.003957+00:00",
+        "created_by": "admin1",
+        "description": "Inventory item: Industrial Tablet",
+        "location": "Office",
+        "name": "Industrial Tablet",
+        "name_lower": "industrial tablet",
+        "quantity": 94
+    },
+    {
+        "item_id": 925,
+        "created_at": "2026-12-08T03:54:04.003958+00:00",
+        "created_by": "admin1",
+        "description": "Inventory item: Classic Keyboard",
+        "location": "Office",
+        "name": "Classic Keyboard",
+        "name_lower": "classic keyboard",
+        "quantity": 43
+    },
+    {
+        "item_id": 926,
+        "created_at": "2026-12-08T03:54:04.003960+00:00",
+        "created_by": "admin1",
+        "description": "Inventory item: Ergonomic Fan",
+        "location": "Warehouse A",
+        "name": "Ergonomic Fan",
+        "name_lower": "ergonomic fan",
+        "quantity": 84
+    },
+    {
+        "item_id": 927,
+        "created_at": "2026-12-08T03:54:04.003961+00:00",
+        "created_by": "admin1",
+        "description": "Inventory item: Smart Tripod",
+        "location": "Warehouse B",
+        "name": "Smart Tripod",
+        "name_lower": "smart tripod",
+        "quantity": 65
+    },
+    {
+        "item_id": 928,
+        "created_at": "2026-12-08T03:54:04.003963+00:00",
+        "created_by": "admin1",
+        "description": "Inventory item: Gaming Calculator",
+        "location": "Warehouse A",
+        "name": "Gaming Calculator",
+        "name_lower": "gaming calculator",
+        "quantity": 9
+    },
+    {
+        "item_id": 929,
+        "created_at": "2026-12-08T03:54:04.003964+00:00",
+        "created_by": "admin1",
+        "description": "Inventory item: Classic Desk",
+        "location": "Warehouse A",
+        "name": "Classic Desk",
+        "name_lower": "classic desk",
+        "quantity": 4
+    },
+    {
+        "item_id": 930,
+        "created_at": "2026-12-08T03:54:04.003966+00:00",
+        "created_by": "admin1",
+        "description": "Inventory item: Portable Charger",
+        "location": "Warehouse A",
+        "name": "Portable Charger",
+        "name_lower": "portable charger",
+        "quantity": 35
+    },
+    {
+        "item_id": 931,
+        "created_at": "2026-12-08T03:54:04.003967+00:00",
+        "created_by": "admin1",
+        "description": "Inventory item: Standard Notebook",
+        "location": "Warehouse A",
+        "name": "Standard Notebook",
+        "name_lower": "standard notebook",
+        "quantity": 51
+    },
+    {
+        "item_id": 932,
+        "created_at": "2026-12-08T03:54:04.003969+00:00",
+        "created_by": "admin1",
+        "description": "Inventory item: Professional Printer",
+        "location": "Warehouse B",
+        "name": "Professional Printer",
+        "name_lower": "professional printer",
+        "quantity": 33
+    },
+    {
+        "item_id": 933,
+        "created_at": "2026-12-08T03:54:04.003970+00:00",
+        "created_by": "admin1",
+        "description": "Inventory item: Portable Chair",
+        "location": "Office",
+        "name": "Portable Chair",
+        "name_lower": "portable chair",
+        "quantity": 84
+    },
+    {
+        "item_id": 934,
+        "created_at": "2026-12-08T03:54:04.003971+00:00",
+        "created_by": "admin1",
+        "description": "Inventory item: Lightweight Calculator",
+        "location": "Office",
+        "name": "Lightweight Calculator",
+        "name_lower": "lightweight calculator",
+        "quantity": 83
+    },
+    {
+        "item_id": 935,
+        "created_at": "2026-12-08T03:54:04.003972+00:00",
+        "created_by": "admin1",
+        "description": "Inventory item: Standard Keyboard",
+        "location": "Warehouse A",
+        "name": "Standard Keyboard",
+        "name_lower": "standard keyboard",
+        "quantity": 60
+    },
+    {
+        "item_id": 936,
+        "created_at": "2026-12-08T03:54:04.003974+00:00",
+        "created_by": "admin1",
+        "description": "Inventory item: Classic Router",
+        "location": "Office",
+        "name": "Classic Router",
+        "name_lower": "classic router",
+        "quantity": 34
+    },
+    {
+        "item_id": 937,
+        "created_at": "2026-12-08T03:54:04.003975+00:00",
+        "created_by": "admin1",
+        "description": "Inventory item: Mini Projector",
+        "location": "Warehouse A",
+        "name": "Mini Projector",
+        "name_lower": "mini projector",
+        "quantity": 28
+    },
+    {
+        "item_id": 938,
+        "created_at": "2026-12-08T03:54:04.003976+00:00",
+        "created_by": "admin1",
+        "description": "Inventory item: Digital Notebook",
+        "location": "Warehouse A",
+        "name": "Digital Notebook",
+        "name_lower": "digital notebook",
+        "quantity": 8
+    },
+    {
+        "item_id": 939,
+        "created_at": "2026-12-08T03:54:04.003978+00:00",
+        "created_by": "admin1",
+        "description": "Inventory item: Lightweight Tripod",
+        "location": "Warehouse A",
+        "name": "Lightweight Tripod",
+        "name_lower": "lightweight tripod",
+        "quantity": 70
+    },
+    {
+        "item_id": 940,
+        "created_at": "2026-12-08T03:54:04.003979+00:00",
+        "created_by": "admin1",
+        "description": "Inventory item: Mini Keyboard",
+        "location": "Warehouse A",
+        "name": "Mini Keyboard",
+        "name_lower": "mini keyboard",
+        "quantity": 97
+    },
+    {
+        "item_id": 941,
+        "created_at": "2026-12-08T03:54:04.003981+00:00",
+        "created_by": "admin1",
+        "description": "Inventory item: Digital Microphone",
+        "location": "Warehouse B",
+        "name": "Digital Microphone",
+        "name_lower": "digital microphone",
+        "quantity": 84
+    },
+    {
+        "item_id": 942,
+        "created_at": "2026-12-08T03:54:04.003982+00:00",
+        "created_by": "admin1",
+        "description": "Inventory item: Heavy Duty Fan",
+        "location": "Warehouse B",
+        "name": "Heavy Duty Fan",
+        "name_lower": "heavy duty fan",
+        "quantity": 87
+    },
+    {
+        "item_id": 943,
+        "created_at": "2026-12-08T03:54:04.003983+00:00",
+        "created_by": "admin1",
+        "description": "Inventory item: Professional Headphones",
+        "location": "Warehouse A",
+        "name": "Professional Headphones",
+        "name_lower": "professional headphones",
+        "quantity": 53
+    },
+    {
+        "item_id": 944,
+        "created_at": "2026-12-08T03:54:04.003984+00:00",
+        "created_by": "admin1",
+        "description": "Inventory item: Lightweight Webcam",
+        "location": "Warehouse B",
+        "name": "Lightweight Webcam",
+        "name_lower": "lightweight webcam",
+        "quantity": 3
+    },
+    {
+        "item_id": 945,
+        "created_at": "2026-12-08T03:54:04.003985+00:00",
+        "created_by": "admin1",
+        "description": "Inventory item: Mini Lamp",
+        "location": "Warehouse B",
+        "name": "Mini Lamp",
+        "name_lower": "mini lamp",
+        "quantity": 6
+    },
+    {
+        "item_id": 946,
+        "created_at": "2026-12-08T03:54:04.003987+00:00",
+        "created_by": "admin1",
+        "description": "Inventory item: Digital USB Cable",
+        "location": "Warehouse B",
+        "name": "Digital USB Cable",
+        "name_lower": "digital usb cable",
+        "quantity": 12
+    },
+    {
+        "item_id": 947,
+        "created_at": "2026-12-08T03:54:04.003988+00:00",
+        "created_by": "admin1",
+        "description": "Inventory item: Universal Charger",
+        "location": "Warehouse B",
+        "name": "Universal Charger",
+        "name_lower": "universal charger",
+        "quantity": 53
+    },
+    {
+        "item_id": 948,
+        "created_at": "2026-12-08T03:54:04.003989+00:00",
+        "created_by": "admin1",
+        "description": "Inventory item: Modern Hard Drive",
+        "location": "Warehouse A",
+        "name": "Modern Hard Drive",
+        "name_lower": "modern hard drive",
+        "quantity": 27
+    },
+    {
+        "item_id": 949,
+        "created_at": "2026-12-08T03:54:04.003991+00:00",
+        "created_by": "admin1",
+        "description": "Inventory item: Professional Microphone",
+        "location": "Warehouse B",
+        "name": "Professional Microphone",
+        "name_lower": "professional microphone",
+        "quantity": 3
+    },
+    {
+        "item_id": 950,
+        "created_at": "2026-12-08T03:54:04.003992+00:00",
+        "created_by": "admin1",
+        "description": "Inventory item: Ergonomic Power Bank",
+        "location": "Warehouse A",
+        "name": "Ergonomic Power Bank",
+        "name_lower": "ergonomic power bank",
+        "quantity": 79
+    },
+    {
+        "item_id": 951,
+        "created_at": "2026-12-08T03:54:04.003993+00:00",
+        "created_by": "admin1",
+        "description": "Inventory item: Heavy Duty Tripod",
+        "location": "Warehouse A",
+        "name": "Heavy Duty Tripod",
+        "name_lower": "heavy duty tripod",
+        "quantity": 62
+    },
+    {
+        "item_id": 952,
+        "created_at": "2026-12-08T03:54:04.003994+00:00",
+        "created_by": "admin1",
+        "description": "Inventory item: Advanced Charger",
+        "location": "Warehouse A",
+        "name": "Advanced Charger",
+        "name_lower": "advanced charger",
+        "quantity": 96
+    },
+    {
+        "item_id": 953,
+        "created_at": "2026-12-08T03:54:04.003996+00:00",
+        "created_by": "admin1",
+        "description": "Inventory item: Modern Controller",
+        "location": "Office",
+        "name": "Modern Controller",
+        "name_lower": "modern controller",
+        "quantity": 50
+    },
+    {
+        "item_id": 954,
+        "created_at": "2026-12-08T03:54:04.003997+00:00",
+        "created_by": "admin1",
+        "description": "Inventory item: Heavy Duty Webcam",
+        "location": "Warehouse B",
+        "name": "Heavy Duty Webcam",
+        "name_lower": "heavy duty webcam",
+        "quantity": 98
+    },
+    {
+        "item_id": 955,
+        "created_at": "2026-12-08T03:54:04.003998+00:00",
+        "created_by": "admin1",
+        "description": "Inventory item: Lightweight Scanner",
+        "location": "Warehouse B",
+        "name": "Lightweight Scanner",
+        "name_lower": "lightweight scanner",
+        "quantity": 68
+    },
+    {
+        "item_id": 956,
+        "created_at": "2026-12-08T03:54:04.004000+00:00",
+        "created_by": "admin1",
+        "description": "Inventory item: Modern Projector",
+        "location": "Warehouse A",
+        "name": "Modern Projector",
+        "name_lower": "modern projector",
+        "quantity": 73
+    },
+    {
+        "item_id": 957,
+        "created_at": "2026-12-08T03:54:04.004001+00:00",
+        "created_by": "admin1",
+        "description": "Inventory item: Classic Speaker",
+        "location": "Warehouse A",
+        "name": "Classic Speaker",
+        "name_lower": "classic speaker",
+        "quantity": 48
+    },
+    {
+        "item_id": 958,
+        "created_at": "2026-12-08T03:54:04.004002+00:00",
+        "created_by": "admin1",
+        "description": "Inventory item: Industrial Tripod",
+        "location": "Office",
+        "name": "Industrial Tripod",
+        "name_lower": "industrial tripod",
+        "quantity": 2
+    },
+    {
+        "item_id": 959,
+        "created_at": "2026-12-08T03:54:04.004003+00:00",
+        "created_by": "admin1",
+        "description": "Inventory item: Basic Printer",
+        "location": "Warehouse A",
+        "name": "Basic Printer",
+        "name_lower": "basic printer",
+        "quantity": 60
+    },
+    {
+        "item_id": 960,
+        "created_at": "2026-12-08T03:54:04.004005+00:00",
+        "created_by": "admin1",
+        "description": "Inventory item: Smart Monitor",
+        "location": "Warehouse A",
+        "name": "Smart Monitor",
+        "name_lower": "smart monitor",
+        "quantity": 26
+    },
+    {
+        "item_id": 961,
+        "created_at": "2026-12-08T03:54:04.004006+00:00",
+        "created_by": "admin1",
+        "description": "Inventory item: Professional Webcam",
+        "location": "Warehouse B",
+        "name": "Professional Webcam",
+        "name_lower": "professional webcam",
+        "quantity": 84
+    },
+    {
+        "item_id": 962,
+        "created_at": "2026-12-08T03:54:04.004007+00:00",
+        "created_by": "admin1",
+        "description": "Inventory item: Universal Fan",
+        "location": "Office",
+        "name": "Universal Fan",
+        "name_lower": "universal fan",
+        "quantity": 34
+    },
+    {
+        "item_id": 963,
+        "created_at": "2026-12-08T03:54:04.004009+00:00",
+        "created_by": "admin1",
+        "description": "Inventory item: Universal Phone",
+        "location": "Office",
+        "name": "Universal Phone",
+        "name_lower": "universal phone",
+        "quantity": 74
+    },
+    {
+        "item_id": 964,
+        "created_at": "2026-12-08T03:54:04.004010+00:00",
+        "created_by": "admin1",
+        "description": "Inventory item: Wireless Charger",
+        "location": "Warehouse B",
+        "name": "Wireless Charger",
+        "name_lower": "wireless charger",
+        "quantity": 73
+    },
+    {
+        "item_id": 965,
+        "created_at": "2026-12-08T03:54:04.004011+00:00",
+        "created_by": "admin1",
+        "description": "Inventory item: Advanced Laptop",
+        "location": "Warehouse B",
+        "name": "Advanced Laptop",
+        "name_lower": "advanced laptop",
+        "quantity": 20
+    },
+    {
+        "item_id": 966,
+        "created_at": "2026-12-08T03:54:04.004013+00:00",
+        "created_by": "admin1",
+        "description": "Inventory item: Lightweight Chair",
+        "location": "Warehouse A",
+        "name": "Lightweight Chair",
+        "name_lower": "lightweight chair",
+        "quantity": 33
+    },
+    {
+        "item_id": 967,
+        "created_at": "2026-12-08T03:54:04.004014+00:00",
+        "created_by": "admin1",
+        "description": "Inventory item: Lightweight Hard Drive",
+        "location": "Office",
+        "name": "Lightweight Hard Drive",
+        "name_lower": "lightweight hard drive",
+        "quantity": 11
+    },
+    {
+        "item_id": 968,
+        "created_at": "2026-12-08T03:54:04.004015+00:00",
+        "created_by": "admin1",
+        "description": "Inventory item: Heavy Duty Phone",
+        "location": "Warehouse A",
+        "name": "Heavy Duty Phone",
+        "name_lower": "heavy duty phone",
+        "quantity": 32
+    },
+    {
+        "item_id": 969,
+        "created_at": "2026-12-08T03:54:04.004016+00:00",
+        "created_by": "admin1",
+        "description": "Inventory item: Smart Webcam",
+        "location": "Warehouse B",
+        "name": "Smart Webcam",
+        "name_lower": "smart webcam",
+        "quantity": 4
+    },
+    {
+        "item_id": 970,
+        "created_at": "2026-12-08T03:54:04.004018+00:00",
+        "created_by": "admin1",
+        "description": "Inventory item: Gaming USB Cable",
+        "location": "Warehouse A",
+        "name": "Gaming USB Cable",
+        "name_lower": "gaming usb cable",
+        "quantity": 63
+    },
+    {
+        "item_id": 971,
+        "created_at": "2026-12-08T03:54:04.004019+00:00",
+        "created_by": "admin1",
+        "description": "Inventory item: Classic Monitor",
+        "location": "Warehouse B",
+        "name": "Classic Monitor",
+        "name_lower": "classic monitor",
+        "quantity": 24
+    },
+    {
+        "item_id": 972,
+        "created_at": "2026-12-08T03:54:04.004020+00:00",
+        "created_by": "admin1",
+        "description": "Inventory item: Rechargeable Adapter",
+        "location": "Warehouse B",
+        "name": "Rechargeable Adapter",
+        "name_lower": "rechargeable adapter",
+        "quantity": 18
+    },
+    {
+        "item_id": 973,
+        "created_at": "2026-12-08T03:54:04.004022+00:00",
+        "created_by": "admin1",
+        "description": "Inventory item: Smart Projector",
+        "location": "Office",
+        "name": "Smart Projector",
+        "name_lower": "smart projector",
+        "quantity": 56
+    },
+    {
+        "item_id": 974,
+        "created_at": "2026-12-08T03:54:04.004023+00:00",
+        "created_by": "admin1",
+        "description": "Inventory item: Universal Router",
+        "location": "Warehouse A",
+        "name": "Universal Router",
+        "name_lower": "universal router",
+        "quantity": 30
+    },
+    {
+        "item_id": 975,
+        "created_at": "2026-12-08T03:54:04.004024+00:00",
+        "created_by": "admin1",
+        "description": "Inventory item: Industrial Headphones",
+        "location": "Warehouse A",
+        "name": "Industrial Headphones",
+        "name_lower": "industrial headphones",
+        "quantity": 38
+    },
+    {
+        "item_id": 976,
+        "created_at": "2026-12-08T03:54:04.004025+00:00",
+        "created_by": "admin1",
+        "description": "Inventory item: Premium Keyboard",
+        "location": "Warehouse B",
+        "name": "Premium Keyboard",
+        "name_lower": "premium keyboard",
+        "quantity": 70
+    },
+    {
+        "item_id": 977,
+        "created_at": "2026-12-08T03:54:04.004026+00:00",
+        "created_by": "admin1",
+        "description": "Inventory item: Mini Notebook",
+        "location": "Warehouse A",
+        "name": "Mini Notebook",
+        "name_lower": "mini notebook",
+        "quantity": 11
+    },
+    {
+        "item_id": 978,
+        "created_at": "2026-12-08T03:54:04.004028+00:00",
+        "created_by": "admin1",
+        "description": "Inventory item: Heavy Duty Microphone",
+        "location": "Warehouse A",
+        "name": "Heavy Duty Microphone",
+        "name_lower": "heavy duty microphone",
+        "quantity": 54
+    },
+    {
+        "item_id": 979,
+        "created_at": "2026-12-08T03:54:04.004029+00:00",
+        "created_by": "admin1",
+        "description": "Inventory item: Standard Microphone",
+        "location": "Warehouse A",
+        "name": "Standard Microphone",
+        "name_lower": "standard microphone",
+        "quantity": 29
+    },
+    {
+        "item_id": 980,
+        "created_at": "2026-12-08T03:54:04.004030+00:00",
+        "created_by": "admin1",
+        "description": "Inventory item: Premium Scanner",
+        "location": "Office",
+        "name": "Premium Scanner",
+        "name_lower": "premium scanner",
+        "quantity": 23
+    },
+    {
+        "item_id": 981,
+        "created_at": "2026-12-08T03:54:04.004032+00:00",
+        "created_by": "admin1",
+        "description": "Inventory item: Lightweight Router",
+        "location": "Warehouse A",
+        "name": "Lightweight Router",
+        "name_lower": "lightweight router",
+        "quantity": 8
+    },
+    {
+        "item_id": 982,
+        "created_at": "2026-12-08T03:54:04.004033+00:00",
+        "created_by": "admin1",
+        "description": "Inventory item: Wireless Fan",
+        "location": "Office",
+        "name": "Wireless Fan",
+        "name_lower": "wireless fan",
+        "quantity": 60
+    },
+    {
+        "item_id": 983,
+        "created_at": "2026-12-08T03:54:04.004034+00:00",
+        "created_by": "admin1",
+        "description": "Inventory item: Lightweight Charger",
+        "location": "Warehouse A",
+        "name": "Lightweight Charger",
+        "name_lower": "lightweight charger",
+        "quantity": 4
+    },
+    {
+        "item_id": 984,
+        "created_at": "2026-12-08T03:54:04.004035+00:00",
+        "created_by": "admin1",
+        "description": "Inventory item: Lightweight Desk",
+        "location": "Warehouse A",
+        "name": "Lightweight Desk",
+        "name_lower": "lightweight desk",
+        "quantity": 25
+    },
+    {
+        "item_id": 985,
+        "created_at": "2026-12-08T03:54:04.004036+00:00",
+        "created_by": "admin1",
+        "description": "Inventory item: Premium Flash Drive",
+        "location": "Warehouse B",
+        "name": "Premium Flash Drive",
+        "name_lower": "premium flash drive",
+        "quantity": 32
+    },
+    {
+        "item_id": 986,
+        "created_at": "2026-12-08T03:54:04.004038+00:00",
+        "created_by": "admin1",
+        "description": "Inventory item: Wireless Laptop",
+        "location": "Warehouse B",
+        "name": "Wireless Laptop",
+        "name_lower": "wireless laptop",
+        "quantity": 8
+    },
+    {
+        "item_id": 987,
+        "created_at": "2026-12-08T03:54:04.004039+00:00",
+        "created_by": "admin1",
+        "description": "Inventory item: Classic Charger",
+        "location": "Office",
+        "name": "Classic Charger",
+        "name_lower": "classic charger",
+        "quantity": 34
+    },
+    {
+        "item_id": 988,
+        "created_at": "2026-12-08T03:54:04.004040+00:00",
+        "created_by": "admin1",
+        "description": "Inventory item: Advanced Flash Drive",
+        "location": "Warehouse A",
+        "name": "Advanced Flash Drive",
+        "name_lower": "advanced flash drive",
+        "quantity": 56
+    },
+    {
+        "item_id": 989,
+        "created_at": "2026-12-08T03:54:04.004041+00:00",
+        "created_by": "admin1",
+        "description": "Inventory item: Mini Camera",
+        "location": "Warehouse A",
+        "name": "Mini Camera",
+        "name_lower": "mini camera",
+        "quantity": 34
+    },
+    {
+        "item_id": 990,
+        "created_at": "2026-12-08T03:54:04.004043+00:00",
+        "created_by": "admin1",
+        "description": "Inventory item: Wireless Hard Drive",
+        "location": "Warehouse B",
+        "name": "Wireless Hard Drive",
+        "name_lower": "wireless hard drive",
+        "quantity": 26
+    },
+    {
+        "item_id": 991,
+        "created_at": "2026-12-08T03:54:04.004044+00:00",
+        "created_by": "admin1",
+        "description": "Inventory item: Mini Power Bank",
+        "location": "Office",
+        "name": "Mini Power Bank",
+        "name_lower": "mini power bank",
+        "quantity": 86
+    },
+    {
+        "item_id": 992,
+        "created_at": "2026-12-08T03:54:04.004045+00:00",
+        "created_by": "admin1",
+        "description": "Inventory item: Industrial Power Bank",
+        "location": "Office",
+        "name": "Industrial Power Bank",
+        "name_lower": "industrial power bank",
+        "quantity": 27
+    },
+    {
+        "item_id": 993,
+        "created_at": "2026-12-08T03:54:04.004046+00:00",
+        "created_by": "admin1",
+        "description": "Inventory item: Compact Calculator",
+        "location": "Warehouse A",
+        "name": "Compact Calculator",
+        "name_lower": "compact calculator",
+        "quantity": 69
+    },
+    {
+        "item_id": 994,
+        "created_at": "2026-12-08T03:54:04.004047+00:00",
+        "created_by": "admin1",
+        "description": "Inventory item: Universal Monitor",
+        "location": "Warehouse B",
+        "name": "Universal Monitor",
+        "name_lower": "universal monitor",
+        "quantity": 5
+    },
+    {
+        "item_id": 995,
+        "created_at": "2026-12-08T03:54:04.004048+00:00",
+        "created_by": "admin1",
+        "description": "Inventory item: Rechargeable Laptop",
+        "location": "Warehouse A",
+        "name": "Rechargeable Laptop",
+        "name_lower": "rechargeable laptop",
+        "quantity": 20
+    },
+    {
+        "item_id": 996,
+        "created_at": "2026-12-08T03:54:04.004050+00:00",
+        "created_by": "admin1",
+        "description": "Inventory item: Mini Scanner",
+        "location": "Office",
+        "name": "Mini Scanner",
+        "name_lower": "mini scanner",
+        "quantity": 48
+    },
+    {
+        "item_id": 997,
+        "created_at": "2026-12-08T03:54:04.004051+00:00",
+        "created_by": "admin1",
+        "description": "Inventory item: Digital Keyboard",
+        "location": "Warehouse A",
+        "name": "Digital Keyboard",
+        "name_lower": "digital keyboard",
+        "quantity": 64
+    },
+    {
+        "item_id": 998,
+        "created_at": "2026-12-08T03:54:04.004052+00:00",
+        "created_by": "admin1",
+        "description": "Inventory item: Digital Tripod",
+        "location": "Office",
+        "name": "Digital Tripod",
+        "name_lower": "digital tripod",
+        "quantity": 60
+    },
+    {
+        "item_id": 999,
+        "created_at": "2026-12-08T03:54:04.004053+00:00",
+        "created_by": "admin1",
+        "description": "Inventory item: Smart Desk",
+        "location": "Office",
+        "name": "Smart Desk",
+        "name_lower": "smart desk",
+        "quantity": 7
+    },
+    {
+        "item_id": 1000,
+        "created_at": "2026-12-08T03:54:04.004055+00:00",
+        "created_by": "admin1",
+        "description": "Inventory item: Smart Laptop",
+        "location": "Warehouse A",
+        "name": "Smart Laptop",
+        "name_lower": "smart laptop",
+        "quantity": 66
+    },
+    {
+        "item_id": 1001,
+        "created_at": "2026-12-08T03:54:04.004056+00:00",
+        "created_by": "admin1",
+        "description": "Inventory item: Basic Phone",
+        "location": "Warehouse B",
+        "name": "Basic Phone",
+        "name_lower": "basic phone",
+        "quantity": 52
+    },
+    {
+        "item_id": 1002,
+        "created_at": "2026-12-08T03:54:04.004058+00:00",
+        "created_by": "admin1",
+        "description": "Inventory item: Gaming Printer",
+        "location": "Office",
+        "name": "Gaming Printer",
+        "name_lower": "gaming printer",
+        "quantity": 3
+    }
+]

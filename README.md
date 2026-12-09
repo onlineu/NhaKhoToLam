@@ -9,9 +9,14 @@ The website URL is: "http://52.220.170.74/"
 NhaKhoToLam (AKA VinDelivery or AVeryBigWarehouse) is a web-based warehouse management application completed with different storing and searching for items algorithms as well as a route planner for the managers/staff to calculate route, time and delivery cost.
 
 This app uses: 
-* Storage Benchmark: Quick Sort, Insertion Sort, Merge Sort, Heap Sort, Timsort, Binary Search, Interpolation Search, Linear Search, Hash Set, and DynamoDB Direct Lookup
-* Route Planner Benchmark: Brute Force, Held-Karp, and Nearest Neighbour (Greedy)
+* For Benchmarking:
+- Storing Benchmark: Quick Sort, Insertion Sort, Merge Sort, Heap Sort, Timsort, Binary Search, Interpolation Search, Linear Search, Hash Set, and DynamoDB Direct Lookup
+- Route Planner Benchmark: Brute Force, Held-Karp, and Nearest Neighbour (Greedy)
 
+* For Live Product:
+- Finding item by ID: Direct key look-up
+- Finding item by name and ID (in All Items tab): Quick Sort
+- Route Planner: Held-Karp
 
 For live testing, please use the following credentials:
 Admin:
